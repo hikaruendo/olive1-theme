@@ -32,7 +32,7 @@ const ja = {
       list: [
         "クラブへの登録：メールアドレス、興味のあること（任意）、登録した日時、表示していた言語",
         "予約：お名前、メールアドレス、本数、受け取り方法、発送先（発送の場合）、お支払い方法、紹介してくれた人の名前（任意）、メモ（任意）、予約した日時",
-        "カードでのお支払い：決済は Stripe のページで行います。カード番号は Olive1 には届きません。Stripe から受け取るのは、お名前、メールアドレス、配送先、決済した金額と結果です",
+        "カード・PayPay でのお支払い：決済は Stripe のページで行います。カード番号や PayPay の情報は Olive1 には届きません。Stripe から受け取るのは、お名前、メールアドレス、配送先、決済した金額と結果です",
         "銀行振込でのお支払い：振込の名義と金額（入金の確認に使います）",
         "お問い合わせ：メールに書かれた内容と、メールアドレス",
         "サイトの閲覧：見られたページ、どこから来たか、国、端末やブラウザの種類といった統計（Vercel Web Analytics）。Cookie は使わず、個人を特定しません。サイトを配信するサーバーには、IPアドレスなどのアクセス記録が残ります。書体の一部は Fontshare から読み込むため、その際にIPアドレスなどが同社に送られます",
@@ -57,7 +57,7 @@ const ja = {
       list: [
         "Resend（米国）：メールの送信、クラブの名簿",
         "Google（米国）：予約の台帳（スプレッドシート）、メールの受信",
-        "Stripe（米国、日本ではストライプジャパン株式会社）：カード決済",
+        "Stripe（米国、日本ではストライプジャパン株式会社）：カード・PayPay の決済",
         "Vercel（米国）：サイトの配信、閲覧の統計",
         "日本郵便など配送事業者：発送（お名前と発送先）",
       ],
@@ -92,7 +92,7 @@ const ja = {
       p: ["集める情報や預け先を変えた時は、このページを書き換えてお知らせします。"],
     },
   ] as Section[],
-  updated: "2026年11月16日 制定",
+  updated: "2026年11月16日 制定・12月5日 改定",
   back: "ホームへ戻る",
 };
 
@@ -121,7 +121,7 @@ const en: typeof ja = {
       list: [
         "Joining the club: email address, what you are interested in (optional), the time you joined, and the language you were viewing",
         "Reserving: name, email address, number of bottles, how you will receive them, shipping address (if shipped), payment method, the name of the person who referred you (optional), notes (optional), and the time of the reservation",
-        "Paying by card: payment happens on Stripe's page. Your card number never reaches Olive1. Stripe passes on your name, email address, shipping address, and the amount and result of the payment",
+        "Paying by card or PayPay: payment happens on Stripe's page. Your card number and PayPay details never reach Olive1. Stripe passes on your name, email address, shipping address, and the amount and result of the payment",
         "Paying by bank transfer: the name on the transfer and the amount, used to match your payment",
         "Contacting Olive1: the content of your email and your email address",
         "Browsing the site: pages viewed, where you came from, country, and device and browser type, as statistics (Vercel Web Analytics). No cookies are used and you are not identified. The server that delivers the site keeps access records such as IP addresses. Some typefaces load from Fontshare, which receives your IP address when they load",
@@ -144,7 +144,7 @@ const en: typeof ja = {
       list: [
         "Resend (United States): sending email, the club list",
         "Google (United States): the reservation ledger (a spreadsheet), incoming email",
-        "Stripe (United States; Stripe Japan in Japan): card payments",
+        "Stripe (United States; Stripe Japan in Japan): card and PayPay payments",
         "Vercel (United States): delivering the site, browsing statistics",
         "Japan Post and other carriers: shipping (name and address)",
       ],
@@ -179,7 +179,7 @@ const en: typeof ja = {
       p: ["If what is collected or where it is kept changes, this page is updated to say so."],
     },
   ] as Section[],
-  updated: "Effective November 16, 2026",
+  updated: "Effective November 16, 2026; updated December 5, 2026",
   back: "Back to home",
 };
 

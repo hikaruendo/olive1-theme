@@ -29,7 +29,7 @@ const msg = {
     receive: "受け取り方法を選んでください。",
     address: "発送先の住所を入力してください。",
     payment: "お支払い方法を選んでください。",
-    noCard: "カード決済の準備がまだです。銀行振込を選んでください。",
+    noCard: "カード・PayPay の決済の準備がまだです。銀行振込を選んでください。",
     noBank: "振込先の設定がまだです。",
     notConfigured: "予約受付の設定がまだです。",
     sendFailed: "予約の送信に失敗しました。時間をおいてもう一度お試しください。",
@@ -45,7 +45,7 @@ const msg = {
     receive: "Please choose how to receive your bottles.",
     address: "Please enter a shipping address.",
     payment: "Please choose a payment method.",
-    noCard: "Card payment is not ready yet. Please choose bank transfer.",
+    noCard: "Card and PayPay payment is not ready yet. Please choose bank transfer.",
     noBank: "Bank transfer details are not set up yet.",
     notConfigured: "Reservations are not set up yet.",
     sendFailed: "The reservation could not be sent. Please try again in a moment.",
@@ -167,7 +167,7 @@ export async function POST(request: Request) {
           `入金を確認したら、本番号（n/${product.bottles}）をお知らせします。`,
         ]
       : [
-          "【カード決済】",
+          "【カード・PayPay の決済】",
           "下のリンクから決済に進んでください。決済ページでは同じ本数を選んでください。",
           cardUrl ?? "",
           `決済を確認したら、本番号（n/${product.bottles}）をお知らせします。`,
@@ -215,7 +215,7 @@ export async function POST(request: Request) {
           `Once the payment is confirmed, your bottle number (n/${product.bottles}) will be sent by email.`,
         ]
       : [
-          "[Card payment]",
+          "[Card or PayPay payment]",
           "Please continue to the payment page below and choose the same number of bottles.",
           cardUrl ?? "",
           `Once the payment is confirmed, your bottle number (n/${product.bottles}) will be sent by email.`,

@@ -87,8 +87,8 @@ export function receiveLabel(r: ReceiveMethod, lang: "ja" | "en" = "ja") {
 }
 
 export function paymentLabel(p: PaymentMethod, lang: "ja" | "en" = "ja") {
-  if (lang === "en") return p === "bank" ? "Bank transfer" : "Card (Stripe)";
-  return p === "bank" ? "銀行振込" : "カード（Stripe）";
+  if (lang === "en") return p === "bank" ? "Bank transfer" : "Card or PayPay (Stripe)";
+  return p === "bank" ? "銀行振込" : "カード・PayPay（Stripe）";
 }
 
 // 予約番号。振込の名義・照合用。R-日付-4桁

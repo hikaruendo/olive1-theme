@@ -92,7 +92,7 @@ export async function POST(request: Request) {
       from,
       to,
       replyTo: email || undefined,
-      subject: `[入金・カード] ${id ?? "予約番号なし"} ${name} ${qty}本 ${yen(amount)}`,
+      subject: `[入金・カード/PayPay] ${id ?? "予約番号なし"} ${name} ${qty}本 ${yen(amount)}`,
       text: [
         `予約番号: ${id ?? "なし（決済リンクから直接）"}`,
         `お名前: ${name}`,
