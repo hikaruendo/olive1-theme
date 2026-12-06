@@ -159,7 +159,7 @@ const ja = {
       },
       {
         q: "いつ届きますか？",
-        a: "12月20日までに発送します。東京都内なら手渡しもできます。",
+        a: "発送してから、2〜3日ほどで届きます。",
       },
       {
         q: "どのくらいの量ですか？",
@@ -171,7 +171,7 @@ const ja = {
       },
       {
         q: "クラブは解約できますか？",
-        a: "はい。メールはいつでも解除できます。しつこい案内は送りません。将来クラブが定期便になっても、スキップ・解約は自由な設計にします。",
+        a: "はい。メールはいつでも解除できます。",
       },
       {
         q: "価格は？",
@@ -344,7 +344,7 @@ const en: typeof ja = {
       },
       {
         q: "When will it arrive?",
-        a: "It ships by December 20. In Tokyo, it can also be handed over in person.",
+        a: "It arrives two or three days after it ships.",
       },
       {
         q: "How much oil is in a bottle?",
@@ -356,7 +356,7 @@ const en: typeof ja = {
       },
       {
         q: "Can I leave the club?",
-        a: "Yes. Unsubscribe any time. No pushy emails. If the club ever becomes a subscription, skipping and cancelling will stay free.",
+        a: "Yes. Unsubscribe any time.",
       },
       {
         q: "How much is it?",
