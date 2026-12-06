@@ -470,7 +470,7 @@ h1,
 }
 .stat-row {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 14px;
   margin: 26px 0;
 }
@@ -805,8 +805,15 @@ h1,
 .episode2 {
   margin-top: clamp(40px, 6vw, 64px);
 }
-.episode2 h3 {
+/* 第何話の題は、どの話も同じ見た目（墨・同じ大きさ）。青いのは区画の見出し「旅の記録」だけ */
+.ep-title {
   font-size: clamp(22px, 3vw, 30px);
+}
+.journey-intro .ep-title {
+  margin-top: 18px;
+}
+.journey-intro .lead {
+  margin-top: 12px;
 }
 .episode2 > p {
   max-width: 720px;
@@ -848,6 +855,23 @@ h1,
 }
 .fb-media img {
   object-fit: cover;
+}
+/* 完成した瓶の写真（切り抜き）を、地の色の上に立てて見せる */
+.fb-media.fb-bottle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.fb-bottle .bottle {
+  position: absolute;
+  top: 6%;
+  bottom: 6%;
+  left: 50%;
+  height: 88%;
+  transform: translateX(-50%);
+}
+.fb-bottle .bottle img {
+  object-fit: contain;
 }
 .fb-spec {
   list-style: none;

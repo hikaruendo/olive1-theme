@@ -7,7 +7,7 @@ const free = yen(product.freeShippingFrom);
 const ja = {
   meta: {
     title: `予約｜Olive1 — ${product.name} ${product.size}`,
-    description: `2026年10〜11月、小豆島で収穫・搾油した油を${product.bottles}本。瓶詰めは${product.bottlingDate}。本番号付きで、12月の会で手渡しか発送。`,
+    description: `2026年10〜11月、小豆島で収穫・搾油した油を${product.bottles}本。瓶詰めは${product.bottlingDate}。本番号付きで、発送か東京都内で手渡し。`,
     ogTitle: `予約｜Olive1 — ${product.name}`,
     ogDescription: `${product.harvest}。${product.bottlingDate}瓶詰め。${product.bottles}本。`,
     thanksTitle: "予約を受け付けました｜Olive1",
@@ -20,10 +20,9 @@ const ja = {
   },
   page: {
     label: "Reserve ／ 予約",
-    h1Prefix: "",
-    h1a: "に詰めた。",
-    h1b: "使い切る。",
-    lead: `2026年10月から11月、小豆島で、僕も収穫と搾油に加わった実の油です。収穫のあいだ毎日搾ってタンクに貯め、11月18日に一度だけ瓶に詰めました。${product.bottles}本。1本ずつ本番号を付けます。`,
+    h1a: "最後の仕上げに",
+    h1b: "ひとかけ。",
+    lead: `2026年秋、小豆島で、私たちが収穫して搾油した純国産エキストラバージンオリーブオイルです。収穫のあいだ毎日搾ってタンクに貯め、11月18日に一度だけ瓶に詰めました。${product.bottles}本。1本ずつ本番号を付けます。`,
     facts: {
       harvest: "収穫・搾油",
       bottling: "瓶詰め",
@@ -37,7 +36,7 @@ const ja = {
       remaining: "残り",
       remainingValue: (n: number) => `${n}本`,
     },
-    note: "酸度 0.10%、過酸化物価 7.9 meq/kg。2026年11月24日に、瓶を開けて1日たった油を、小豆島の工房の測定器（CDR MiniFood）で測りました。エクストラバージンの基準は、酸度0.8%以下、過酸化物価20以下です。ポリフェノールは測れていないので、数字を書きません。",
+    note: "酸度 0.10%、過酸化物価 7.9 meq/kg。小豆島の工房の測定器（CDR MiniFood）で測りました。エクストラバージンの基準は、酸度0.8%以下、過酸化物価20以下です。",
     design: {
       title: "デザイン作成中…",
       sub: "ラベルを作っているところです。できたら、ここに瓶の写真を載せます。",
@@ -56,8 +55,8 @@ const ja = {
     qty: "本数",
     qtyOption: (n: number, price: string) => `${n}本（${price}）`,
     receiveLegend: "受け取り",
-    receiveEvent: "12月の会で受け取る",
-    receiveEventSub: `${product.event}。本番号を付けて手渡しします。`,
+    receiveEvent: "手渡し（東京都内）",
+    receiveEventSub: `${product.eventWindow}。送料はかかりません。`,
     receiveShip: "発送",
     receiveShipSub: `${product.shipWindow}。送料は全国一律 ${yen(product.shipping)}。${free}以上（${freeShippingQty}本から）は送料がかかりません。`,
     address: "発送先（郵便番号・住所・宛名）",
@@ -92,7 +91,7 @@ const ja = {
       payCard: "クレジットカードか PayPay。次の決済ページで、その場で決済されます。",
       deliver: "お渡し",
       deliverShip: `${product.shipWindow}。`,
-      deliverEvent: `「今年の油を開ける会」で手渡しします。${product.eventWindow}。来られなくなった場合は発送に切り替えられます（送料 ${yen(product.shipping)}。${free}以上は送料なし）。`,
+      deliverEvent: `手渡しします。${product.eventWindow}。都合が合わない場合は発送に切り替えられます（送料 ${yen(product.shipping)}。${free}以上は送料なし）。`,
       cancel: "キャンセル・返品",
       cancelValue: `ご入金の前は、メールで取り消せます。ご入金のあとは、お客様のご都合によるキャンセル・返品はお受けできません。破損や品質の不良があった場合は、到着から${product.claimDays}日以内にメールでご連絡ください。交換または返金をします。`,
       legalA: "販売者の情報と条件の全文は ",
@@ -139,7 +138,7 @@ const ja = {
 const en: typeof ja = {
   meta: {
     title: `Reserve｜Olive1 — ${product.name} ${product.size}`,
-    description: `${product.bottles} bottles of oil picked and pressed on Shodoshima in October and November 2026. Bottled ${product.bottlingDateEn}. Each bottle numbered. Handed over at the December gathering in Tokyo, or shipped.`,
+    description: `${product.bottles} bottles of oil picked and pressed on Shodoshima in October and November 2026. Bottled ${product.bottlingDateEn}. Each bottle numbered. Shipped, or handed over in Tokyo.`,
     ogTitle: `Reserve｜Olive1 — ${product.name}`,
     ogDescription: `${product.harvestEn}. Bottled ${product.bottlingDateEn}. ${product.bottles} bottles.`,
     thanksTitle: "Reservation received｜Olive1",
@@ -152,10 +151,9 @@ const en: typeof ja = {
   },
   page: {
     label: "Reserve",
-    h1Prefix: "Bottled on ",
-    h1a: ".",
-    h1b: "Made to be finished.",
-    lead: `Oil from olives picked and pressed on Shodoshima in October and November 2026, with me in the grove and at the mill. During the harvest the oil was pressed daily and kept in a tank, then bottled once, on November 18. ${product.bottles} bottles, each numbered.`,
+    h1a: "A last drizzle,",
+    h1b: "to finish.",
+    lead: `Extra virgin olive oil from Shodoshima, Japan. We picked the olives and pressed them here in autumn 2026. During the harvest the oil was pressed daily and kept in a tank, then bottled once, on November 18. ${product.bottles} bottles, each numbered.`,
     facts: {
       harvest: "Harvest and pressing",
       bottling: "Bottling",
@@ -169,7 +167,7 @@ const en: typeof ja = {
       remaining: "Left",
       remainingValue: (n: number) => `${n} ${n === 1 ? "bottle" : "bottles"}`,
     },
-    note: "Free acidity 0.10%, peroxide value 7.9 meq/kg. Measured on November 24, 2026, one day after opening a bottle, with the reader at the mill on Shodoshima (CDR MiniFood). The limits for extra virgin are 0.8% acidity and a peroxide value of 20. Polyphenols have not been measured, so no number is written for them.",
+    note: "Free acidity 0.10%, peroxide value 7.9 meq/kg. Measured with the reader at the mill on Shodoshima (CDR MiniFood). The limits for extra virgin are 0.8% acidity and a peroxide value of 20.",
     design: {
       title: "Design in progress…",
       sub: "The label is being made. A photo of the bottle goes here when it is ready.",
@@ -188,8 +186,8 @@ const en: typeof ja = {
     qty: "Bottles",
     qtyOption: (n: number, price: string) => `${n} ${n === 1 ? "bottle" : "bottles"} (${price})`,
     receiveLegend: "Collection",
-    receiveEvent: "Collect at the December gathering",
-    receiveEventSub: `${product.eventEn}. Handed over with its bottle number.`,
+    receiveEvent: "Hand delivery in Tokyo",
+    receiveEventSub: `${product.eventWindowEn}. No shipping charge.`,
     receiveShip: "Shipping (within Japan)",
     receiveShipSub: `${product.shipWindowEn}. Shipping is a flat ${yen(product.shipping)} within Japan. Orders of ${free} or more (${freeShippingQty} bottles and up) ship free.`,
     address: "Shipping address (postcode, address, recipient)",
@@ -223,7 +221,7 @@ const en: typeof ja = {
       payCard: "Card or PayPay. You are charged on the payment page that follows.",
       deliver: "Delivery",
       deliverShip: `${product.shipWindowEn}.`,
-      deliverEvent: `Handed over at the gathering to open this year's oil. ${product.eventWindowEn}. If you cannot come, you can switch to shipping (${yen(product.shipping)}, free from ${free}).`,
+      deliverEvent: `Handed over in person. ${product.eventWindowEn}. If we cannot find a time, you can switch to shipping (${yen(product.shipping)}, free from ${free}).`,
       cancel: "Cancellation and returns",
       cancelValue: `Before you pay, you can cancel by email. After payment, cancellations and returns for your own reasons are not accepted. If a bottle arrives broken or faulty, email within ${product.claimDays} days of arrival and it is replaced or refunded.`,
       legalA: "Seller details and full terms are in the ",

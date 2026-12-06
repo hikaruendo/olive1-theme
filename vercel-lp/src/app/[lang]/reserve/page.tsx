@@ -66,8 +66,6 @@ export default async function ReservePage({ params }: { params: Promise<Params> 
             <div className="reserve-copy">
               <p className="label">{t.page.label}</p>
               <h1>
-                {t.page.h1Prefix}
-                {t.product.bottlingLabel}
                 {t.page.h1a}
                 <br />
                 {t.page.h1b}

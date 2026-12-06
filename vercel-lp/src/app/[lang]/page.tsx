@@ -138,11 +138,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
                     </div>
                     <div className="n">{t.transparency.peroxideNote}</div>
                   </div>
-                  <div className="stat pending">
-                    <div className="k">Polyphenol</div>
-                    <div className="v">{t.transparency.notMeasured}</div>
-                    <div className="n">{t.transparency.polyphenolNote}</div>
-                  </div>
                 </div>
 
                 <div className="pheno" aria-label={t.transparency.phenoAria}>
@@ -192,9 +187,9 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
               <div className="oils-note">{t.oils.note}</div>
             </div>
             <div className="first-bottle">
-              <figure className="fb-media">
-                <Image src="/images/harvest-hand-olives.jpg" alt={t.oils.imgAlt} fill sizes="(max-width: 860px) 100vw, 46vw" />
-              </figure>
+              <div className="fb-media fb-bottle">
+                <Bottle alt={t.oils.imgAlt} sizes="(max-width: 860px) 130px, 170px" />
+              </div>
               <div className="fb-body">
                 <ul className="fb-spec">
                   {t.oils.spec.map((row) => (
@@ -245,7 +240,8 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             <div className="journey-top">
               <div className="journey-intro">
                 <p className="label">{t.journey.label}</p>
-                <h2>{t.journey.title}</h2>
+                <h2>{t.journey.heading}</h2>
+                <h3 className="ep-title">{t.journey.title}</h3>
                 <p className="lead">{t.journey.lead}</p>
               </div>
               <figure className="journey-reel">
@@ -267,7 +263,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
               ))}
             </div>
             <div className="episode2">
-              <h3>{t.journey.ep2Title}</h3>
+              <h3 className="ep-title">{t.journey.ep2Title}</h3>
               <p>{t.journey.ep2Body}</p>
               <div className="harvest-photos">
                 {/* 第2話（2026年10月の収穫）。他社のラベルや人の顔が映らないものだけ */}
