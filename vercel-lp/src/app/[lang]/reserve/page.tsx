@@ -43,6 +43,7 @@ export default async function ReservePage({ params }: { params: Promise<Params> 
 
   const facts = [
     { k: t.page.facts.harvest, v: t.product.harvest },
+    { k: t.page.facts.bottling, v: t.product.bottlingDate },
     { k: t.page.facts.size, v: product.size },
     { k: t.page.facts.bottles, v: t.page.facts.bottlesValue },
     { k: t.page.facts.price, v: `${yen(product.price)}${t.page.facts.priceSuffix}` },
