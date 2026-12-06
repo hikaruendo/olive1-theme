@@ -47,9 +47,9 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
               </h1>
               <p className="lead">{t.hero.lead}</p>
               <div className="hero-cta">
-                <a href="#club" className="btn btn-primary">
+                <Link href={L("/reserve")} className="btn btn-primary">
                   {t.hero.ctaPrimary}
-                </a>
+                </Link>
                 <a href="#journey" className="btn btn-ghost">
                   {t.hero.ctaGhost}
                 </a>
@@ -62,18 +62,9 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
                 ))}
               </div>
             </div>
-            {/* 最初の画面＝白地にラベル付きの瓶。題字は鉄崎さんの手書きの画像 */}
+            {/* 最初の画面＝白地にラベル付きの瓶（題字は 2026-12-06 に外した） */}
             <div className="hero-bottle">
               <Bottle alt={`${product.name} ${product.size}`} sizes="(max-width: 860px) 110px, 150px" priority />
-              <Image
-                className="hero-title"
-                src="/images/brand/title_hikarus_olive.png"
-                alt={product.name}
-                width={781}
-                height={473}
-                sizes="(max-width: 860px) 150px, 280px"
-                priority
-              />
             </div>
           </div>
           {/* 畑の写真は瓶のすぐ下へ */}
@@ -140,19 +131,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
                   </div>
                 </div>
 
-                <div className="pheno" aria-label={t.transparency.phenoAria}>
-                  {t.transparency.phenoScale.map((row) => (
-                    <div className="bar" key={row.range}>
-                      <span className="rng">{row.range}</span>
-                      <div>
-                        <div className="track">
-                          <span className="fill" style={{ width: row.width }} />
-                        </div>
-                        <span className="lb">{row.strong ? <b>{row.label}</b> : row.label}</span>
-                      </div>
-                    </div>
-                  ))}
-                </div>
 
                 <div className="disc" aria-label={t.transparency.discAria}>
                   {t.transparency.disclosure.map((item) => (
@@ -411,9 +389,9 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             <Image className="olive-mark" src="/images/brand/olive_black.png" alt="" width={720} height={840} sizes="64px" />
             <p className="label">{t.final.label}</p>
             <h2>{t.final.title}</h2>
-            <a href="#club" className="btn btn-primary">
+            <Link href={L("/reserve")} className="btn btn-primary">
               {t.final.cta}
-            </a>
+            </Link>
           </div>
         </section>
       </main>

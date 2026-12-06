@@ -1987,11 +1987,11 @@ footer a:hover {
   margin: 0;
   color: var(--ink);
 }
-/* ラベル付きの瓶の写真（components/bottle.tsx）。写真は 560×1600 */
+/* ラベル付きの瓶の写真（components/bottle.tsx）。写真は 608×1600・縁は黄色く光らせている */
 .bottle {
   position: relative;
   margin: 0;
-  aspect-ratio: 560 / 1600;
+  aspect-ratio: 608 / 1600;
   flex: 0 0 auto;
 }
 .bottle img {

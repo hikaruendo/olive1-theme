@@ -16,7 +16,7 @@ const ja = {
     h1hl: "旬",
     h1b: "があります。",
     lead: "エクストラバージンオリーブオイル（EVOO）は、オリーブの果汁です。搾った瞬間から変わっていく、生鮮に近い食べもの。開けた日からは空気にふれて、香りが少しずつ重くなっていきます。目安は、開けてから2ヶ月。だから、2ヶ月で使い切れる量にしました。今年の搾りたてを、小豆島から。11月18日に詰めました。",
-    ctaPrimary: "最前列の席を取る（無料）",
+    ctaPrimary: "予約ページを見る",
     ctaGhost: "旅を見る",
     chips: ["自分で飲んで選んだ油だけ", "酸度と過酸化物価を測る", "工房から直接お届け"],
     imgAlt: "小豆島のオリーブ古木（Episode 1 の産地）",
@@ -53,12 +53,6 @@ const ja = {
     lead: "香りの印象だけでなく、測った数字も判断材料として載せます。ポリフェノールは、喉のピリッとした辛みや苦みのもとです。",
     acidityNote: "酸度（基準は0.8%以下）",
     peroxideNote: "過酸化物価（基準は20以下）",
-    phenoAria: "ポリフェノールの目安",
-    phenoScale: [
-      { range: "100–250", width: "38%", label: "一般的な市販EVOO", strong: false },
-      { range: "250+", width: "64%", label: "スペシャルティの入口", strong: false },
-      { range: "300+", width: "92%", label: "Olive1が探す基準", strong: true },
-    ],
     discAria: "公開している項目",
     disclosure: ["酸度", "過酸化物価", "測った道具", "産地", "搾った年月", "瓶詰め日"],
     note: "※小豆島の工房の測定器（CDR MiniFood）で測った数字です。",
@@ -186,9 +180,9 @@ const ja = {
     ] as { q: string; a: string; open?: boolean }[],
   },
   final: {
-    label: "Join the journey",
-    title: "最前列の席は、いまなら空いています。",
-    cta: "クラブに入る（無料）",
+    label: "On sale",
+    title: "今年の36本、販売しています。",
+    cta: "予約ページを見る",
   },
 };
 
@@ -207,7 +201,7 @@ const en: typeof ja = {
     h1hl: "season",
     h1b: ".",
     lead: "Extra virgin olive oil is olive juice. It starts changing the moment it is pressed, closer to fresh produce than to a pantry staple. Once opened, air gets in and the aroma slowly goes flat. Two months is the mark. So the bottle holds what you can finish in two months. This year's fresh oil, from Shodoshima, bottled on November 18.",
-    ctaPrimary: "Take a front-row seat (free)",
+    ctaPrimary: "See the reservation page",
     ctaGhost: "See the journey",
     chips: ["Only oil I have tasted and chosen", "Acidity and peroxide value measured", "Straight from the mill"],
     imgAlt: "Old olive trees on Shodoshima, the origin in Episode 1",
@@ -244,12 +238,6 @@ const en: typeof ja = {
     lead: "Beyond how it smells, the measured numbers are here too. Polyphenols are what give the peppery catch in the throat and the bitterness.",
     acidityNote: "Free acidity (limit: 0.8%)",
     peroxideNote: "Peroxide value (limit: 20)",
-    phenoAria: "Polyphenol reference scale",
-    phenoScale: [
-      { range: "100–250", width: "38%", label: "Typical supermarket EVOO", strong: false },
-      { range: "250+", width: "64%", label: "Where specialty begins", strong: false },
-      { range: "300+", width: "92%", label: "What Olive1 looks for", strong: true },
-    ],
     discAria: "What is published",
     disclosure: ["Free acidity", "Peroxide value", "The reader used", "Origin", "Month pressed", "Bottling date"],
     note: "Measured with the reader at the mill on Shodoshima (CDR MiniFood).",
@@ -377,9 +365,9 @@ const en: typeof ja = {
     ],
   },
   final: {
-    label: "Join the journey",
-    title: "The front-row seats are still open.",
-    cta: "Join the club (free)",
+    label: "On sale",
+    title: "This year's 36 bottles are on sale.",
+    cta: "See the reservation page",
   },
 };
 

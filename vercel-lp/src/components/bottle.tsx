@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 // ラベルを貼った瓶の写真（実物を撮って、瓶だけを切り抜いたもの・背景は透明）。
-// 元の写真は 560×1600。縁だけ撮った写真の背景を残してぼかし、切り抜き感を消している（2026-12-06）。大きさは globals.css の .bottle（高さ）で決める。
+// 元の写真は 608×1600。切り抜き感を消すため、縁を黄色の線と光でイラストっぽく囲んでいる（2026-12-06）。大きさは globals.css の .bottle（高さ）で決める。
 
 type Props = { alt: string; sizes?: string; priority?: boolean };
 
