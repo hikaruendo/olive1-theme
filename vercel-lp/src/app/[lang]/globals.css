@@ -374,9 +374,6 @@ h1,
   justify-content: center;
   gap: clamp(14px, 3vw, 36px);
 }
-.hero-bottle .bottle {
-  height: clamp(300px, 46vw, 540px);
-}
 .hero-title {
   width: clamp(150px, 22vw, 280px);
   height: auto;
@@ -896,7 +893,12 @@ h1,
   height: clamp(320px, 46vw, 560px);
 }
 .reserve-visual .bottle-card {
-  height: 220px;
+  height: clamp(300px, 40vw, 420px);
+}
+@media (max-width: 560px) {
+  .reserve-visual .bottle-card {
+    height: 250px;
+  }
 }
 .fb-spec {
   list-style: none;
@@ -2035,11 +2037,13 @@ footer a:hover {
   padding: clamp(20px, 3vw, 30px) 0;
   border-top: 1px solid var(--line);
 }
-.reserve-visual .bottle {
-  height: clamp(280px, 40vw, 380px);
-}
 .reserve-visual .hero-title {
   width: clamp(140px, 30vw, 220px);
+}
+@media (max-width: 560px) {
+  .reserve-visual .hero-title {
+    width: 120px;
+  }
 }
 /* オリーブの枝（余白のあしらい） */
 .olive-mark {
