@@ -27,7 +27,7 @@ export const articles: Article[] = [
     cat: "SEASON",
     title: "オリーブオイルは、旬があります",
     dek: "新茶や新米に「今年のもの」があるように、オリーブオイルにも搾りたての季節があります。賞味期限ではなく搾油日を見る、という選び方の話。",
-    hero: "/images/harvest-fruit.jpg",
+    hero: "/images/season-olives-shodoshima.jpg",
     readMin: 5,
     keywords: ["オリーブオイル 旬", "搾油日", "収穫年", "新物", "鮮度"],
     blocks: [

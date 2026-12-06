@@ -8,7 +8,7 @@ export const articlesEn: Article[] = [
     cat: "SEASON",
     title: "Olive oil has a season",
     dek: "Tea and rice have a new crop each year. So does olive oil. On choosing by pressing date rather than best-before date.",
-    hero: "/images/harvest-fruit.jpg",
+    hero: "/images/season-olives-shodoshima.jpg",
     readMin: 5,
     keywords: ["olive oil season", "pressing date", "harvest year", "new harvest", "freshness"],
     blocks: [

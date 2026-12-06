@@ -1216,6 +1216,10 @@ h1,
 .final .label {
   justify-content: center;
 }
+/* 中央寄せの見出しは頭の線を外す（線のぶん文字が右にずれるため） */
+.final .label::before {
+  display: none;
+}
 .final h2 {
   font-size: clamp(26px, 4.6vw, 44px);
   margin-bottom: 20px;
