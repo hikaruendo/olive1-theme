@@ -103,8 +103,6 @@ export const articlesEn: Article[] = [
     hero: "/images/sip-oil.jpg",
     readMin: 5,
     keywords: ["real olive oil", "how to tell", "polyphenols", "acidity", "freshness"],
-    video: "/videos/reel-goodevoo.mp4",
-    videoPoster: "/images/posters/reel-goodevoo.jpg",
     blocks: [
       { type: "p", text: "How do you pick a good olive oil? Not by the name on the bottle. What matters is how fresh it is, how much polyphenol it holds, and how low its acidity has stayed. Here is what a producer at a mill on Shodoshima told me, with a way to check it at home." },
 
@@ -125,10 +123,12 @@ export const articlesEn: Article[] = [
       { type: "h", text: "The throat test, at home" },
       { type: "p", text: "You can check all of this with your own throat. No special tools. A small dish, a spoon and your own throat are enough." },
       { type: "list", items: [
-        "Pour about a teaspoon into a small dish (room temperature is best; warm it in your hands if it is cold)",
-        "Cover the dish with your hand, swirl a little to release the aroma, then smell for green notes",
-        "Take it into your mouth and roll it over your whole tongue, noting bitterness and fruit",
-        "Swallow slowly and feel for the peppery catch left in your throat",
+        "Pour about a teaspoon into a small dish. If it is cold, cup the dish in your hands until it is about skin temperature",
+        "Cover the dish with your hand and swirl gently. Lift your hand and smell straight away for green notes",
+        "Take about half a teaspoon into your mouth and spread it over your whole tongue, noting bitterness and fruit",
+        "With the oil still in your mouth, part your lips a little and draw air in through your teeth with a short, sharp slurp. The air mixes with the oil and carries the aroma up into your nose. Do it two or three times",
+        "Swallow slowly and feel for the peppery catch left in your throat. It may make you cough",
+        "If you are comparing more than one oil, eat a slice of apple and rinse with water in between",
       ]},
       { type: "p", text: "Three signs to look for. A green aroma, like cut grass or green apple. A light bitterness at the back of the tongue. And a peppery catch in the throat after swallowing. If instead it is just oily, with no aroma and no pepper, heavy and sticky, or smelling of old oil, the freshness has gone." },
       { type: "quote", text: "How strong the pepper is tells you about character, not quality. A strong oil sharpens a dish. A gentle one is easy to use every day. Choose by what you will do with it and you will not go wrong." },
@@ -169,8 +169,6 @@ export const articlesEn: Article[] = [
     hero: "/images/shodoshima-grove-wide.jpg",
     readMin: 5,
     keywords: ["Japanese olive oil", "price", "price rise", "Shodoshima", "differences"],
-    video: "/videos/reel-domestic.mp4",
-    videoPoster: "/images/posters/reel-domestic.jpg",
     blocks: [
       { type: "p", text: "Extra virgin olive oil from Shodoshima and other Japanese groves can cost several times an imported bottle. Feeling that it is too expensive is a fair reaction. Knowing where the price comes from changes the picture." },
       { type: "h", text: "1. Small yields" },

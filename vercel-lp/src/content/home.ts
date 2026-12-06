@@ -81,7 +81,7 @@ const ja = {
   sip: {
     label: "First Sip ／ 確かめ方",
     title: "喉で確かめる",
-    body: "エクストラバージンオリーブオイルの状態は、飲んだあと喉に残るピリッとした辛みで見当がつきます。小皿に少し注いで、香りをかいで、ゆっくり飲み込む。それだけで、いま家にある一本のことがだいぶ分かります。",
+    body: "エクストラバージンオリーブオイルの状態は、飲んだあと喉に残るピリッとした辛みで見当がつきます。小皿に少し注いで香りをかぎ、口に含んだら「ひっ」と息を吸って香りを確かめ、ゆっくり飲み込む。それだけで、いま家にある一本のことがだいぶ分かります。",
     fine: "やり方は読み物にまとめています。特別な道具はいりません。",
     cta: "喉テストのやり方を読む",
     imgAlt: "テイスティンググラスに注がれたエクストラバージンオリーブオイル",
@@ -250,7 +250,7 @@ const en: typeof ja = {
   sip: {
     label: "First Sip ／ How to check",
     title: "Check it in your throat",
-    body: "You can tell a lot about an extra virgin olive oil from the peppery catch it leaves in your throat after you swallow. Pour a little into a small dish, smell it, swallow slowly. That alone tells you a great deal about the bottle in your kitchen right now.",
+    body: "You can tell a lot about an extra virgin olive oil from the peppery catch it leaves in your throat after you swallow. Pour a little into a small dish and smell it. Take a sip, slurp in some air to bring up the aroma, then swallow slowly. That alone tells you a great deal about the bottle in your kitchen right now.",
     fine: "The full method is in the journal. No special tools needed.",
     cta: "Read how to do the throat test",
     imgAlt: "Extra virgin olive oil poured into a tasting glass",

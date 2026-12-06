@@ -19,8 +19,6 @@ export type Article = {
   keywords: string[];
   blocks: JournalBlock[];
   related: string[];
-  video?: string; // optional 9:16 reel embedded in the article
-  videoPoster?: string;
 };
 
 export const articles: Article[] = [
@@ -124,8 +122,6 @@ export const articles: Article[] = [
     hero: "/images/sip-oil.jpg",
     readMin: 5,
     keywords: ["オリーブオイル 本物", "見分け方", "ポリフェノール", "酸度", "鮮度"],
-    video: "/videos/reel-goodevoo.mp4",
-    videoPoster: "/images/posters/reel-goodevoo.jpg",
     blocks: [
       { type: "p", text: "「良いオリーブオイルってどう選ぶの？」——答えは、有名な銘柄かどうかでは決まりません。大事なのは、①どれだけ新鮮か、②ポリフェノールが多いか、③酸度が低く保たれているか。小豆島の搾油所で作り手に聞いた話を、家で確かめる方法とあわせて整理します。" },
 
@@ -146,10 +142,12 @@ export const articles: Article[] = [
       { type: "h", text: "家でできる“喉テスト”" },
       { type: "p", text: "ここまでの良し悪しは、じつは自分の喉でも確かめられます。特別な道具はいりません。小皿とスプーン、そして自分の喉があれば十分です。" },
       { type: "list", items: [
-        "小皿に小さじ1杯ほどを注ぐ（常温がおすすめ。冷えていたら手で温めます）",
-        "皿を手で覆い、少し回して香りを立ててから、鼻で青い香りを確かめます",
-        "口に含み、舌全体に転がして、苦みと果実感を見ます",
-        "最後にゆっくり飲み込み、喉に残る辛み（ピリッ）を確かめます",
+        "小皿に小さじ1杯ほどを注ぎます。冷えていたら、皿を手で包んで人肌くらいまで温めます",
+        "皿を手で覆って軽く回し、手を外したらすぐに鼻を近づけて、青い香りを確かめます",
+        "小さじ半分ほどを口に含み、舌全体に広げて、苦みと果実感を見ます",
+        "口に含んだあと、唇を少し開けて、歯のすき間から「ひっ」と息を吸いながら香りを確かめます。油と空気が混ざって、鼻に抜ける香りがはっきりします。2〜3回くり返します",
+        "最後にゆっくり飲み込み、喉に残る辛み（ピリッ）を確かめます。思わず咳が出ることもあります",
+        "2本以上を比べるときは、あいだにりんごをひと切れ食べて、水で口をすすぎます",
       ]},
       { type: "p", text: "見るべきサインは3つ。刈りたての草や青リンゴのような“青い”香りがあるか。舌の奥に軽い苦みがあるか。そして飲み込んだあと、喉がピリッとするか。逆に、油っぽいだけで香りも辛みもなく、べたついた重さや古い油の匂いがすれば、鮮度が落ちているサインです。" },
       { type: "quote", text: "辛みの強さは“良し悪し”ではなく“個性”です。強い一本は料理の輪郭を立て、やさしい一本は毎日かけやすい。用途で選べば失敗しません。" },
@@ -190,8 +188,6 @@ export const articles: Article[] = [
     hero: "/images/shodoshima-grove-wide.jpg",
     readMin: 5,
     keywords: ["国産 オリーブオイル", "値段", "値上げ", "小豆島", "違い"],
-    video: "/videos/reel-domestic.mp4",
-    videoPoster: "/images/posters/reel-domestic.jpg",
     blocks: [
       { type: "p", text: "小豆島などの国産エクストラバージンオリーブオイルは、海外産の何倍もの値段がつくことがあります。「高すぎない？」と感じるのは自然です。でも、その背景を知ると見え方が変わります。" },
       { type: "h", text: "① 収量が少ない" },
@@ -270,7 +266,6 @@ export const journalText = {
     fallbackTitle: "読み物｜Olive1",
     labelSuffix: " ／ 読み物",
     readTime: (m: number) => `読み時間 約${m}分`,
-    watch: "Watch ／ 動画で見る",
     keepReading: "Keep reading ／ 続けて読む",
     related: "この話のつづき",
     backToList: "読み物の一覧へ",
@@ -288,7 +283,6 @@ export const journalText = {
     fallbackTitle: "Journal｜Olive1",
     labelSuffix: " ／ Journal",
     readTime: (m: number) => `About ${m} min read`,
-    watch: "Watch",
     keepReading: "Keep reading",
     related: "Where this leads",
     backToList: "All articles",
