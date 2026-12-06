@@ -10,8 +10,8 @@ export const product = {
   bottles: 36, // 詰める本数。本番号は付けない＝2026-12-06 Hikaru（2026-11-19 Hikaru：48本から36本に変更）。売るのは33本（台帳の TOTAL・会の試飲に3本）
   // 特定商取引法の表示に使う条件（2026-11-16 Hikaru）。変える時は /legal と予約フォームの確認欄も同じ値を読む
   payDays: 7, // 銀行振込の期限＝ご注文から7日以内。過ぎたらご注文は取り消し
-  shipWindow: "2026年12月中旬から順次、12月20日までに発送します",
-  shipWindowEn: "Ships from mid-December 2026, all sent by December 20",
+  shipWindow: "ご入金を確認したら、順次発送します",
+  shipWindowEn: "Ships in order once payment is confirmed",
   eventWindow: "東京都内。日時と場所は、ご注文のあとにメールでご相談します",
   eventWindowEn: "In Tokyo. We agree the day and place by email after you order",
   claimDays: 7, // 破損・不良の連絡期限＝到着から7日以内
