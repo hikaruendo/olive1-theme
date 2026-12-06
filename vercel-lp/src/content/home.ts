@@ -3,23 +3,23 @@ import type { Lang } from "@/lib/i18n";
 // トップページの文言。日本語が原文。英語は直訳にせず、同じ事実を同じ順で言う。
 const ja = {
   meta: {
-    title: "Olive1 | 見えるEVOO、毎日のごはんに｜スペシャルティ エクストラバージンオリーブオイル",
+    title: "Olive1 | 小豆島の国産エクストラバージンオリーブオイル Hikaru's Olive",
     description:
       "小豆島で摘んで搾った、今年の国産エキストラバージンオリーブオイル。自分で飲んで選び、酸度と過酸化物価を測って載せています。36本を販売中。",
-    ogTitle: "Olive1 | 見えるEVOO、毎日のごはんに",
+    ogTitle: "Olive1 | 小豆島の国産エクストラバージンオリーブオイル Hikaru's Olive",
     ogDescription: "小豆島で摘んで搾った、今年の国産エキストラバージンオリーブオイル。36本を販売中。",
   },
   topbar: { lead: "販売中 ─ ", strong: "Hikaru's Olive 36本", rest: "。小豆島で手摘みした、今年の国産オリーブオイル。" },
   hero: {
-    eng: "Tokyo Specialty EVOO",
-    h1a: "オリーブオイルは、",
-    h1hl: "旬",
-    h1b: "があります。",
+    eng: "Shodoshima · 2026",
+    h1a: "今年の小豆島の油、",
+    h1hl: "36",
+    h1b: "本。",
     lead: "エクストラバージンオリーブオイル（EVOO）は、オリーブの果汁です。搾った瞬間から変わっていく、生鮮に近い食べもの。開けた日からは空気にふれて、香りが少しずつ重くなっていきます。目安は、開けてから2ヶ月。だから、2ヶ月で使い切れる量にしました。今年の搾りたてを、小豆島から。",
     ctaPrimary: "予約ページを見る",
     ctaGhost: "旅を見る",
     chips: ["自分で飲んで選んだ油だけ", "酸度と過酸化物価を測る", "工房から直接お届け"],
-    imgAlt: "小豆島のオリーブ古木",
+    imgAlt: "小豆島のオリーブの丘から見た海と町",
     badgePrefix: "📍 ",
     badgePlace: "小豆島",
   },
@@ -172,23 +172,23 @@ const ja = {
 
 const en: typeof ja = {
   meta: {
-    title: "Olive1 | Olive oil you can read | Specialty extra virgin olive oil from Tokyo",
+    title: "Olive1 | Hikaru's Olive, extra virgin olive oil from Shodoshima, Japan",
     description:
-      "Extra virgin olive oil from Shodoshima, Japan, picked and pressed this year. Tasted and chosen by me, with acidity and peroxide value measured and published. 36 bottles on sale. as it happens. Pre-registration open.",
-    ogTitle: "Olive1 | Olive oil you can read",
+      "Extra virgin olive oil from Shodoshima, Japan, picked and pressed this year. Tasted and chosen by me, with acidity and peroxide value measured and published. 36 bottles on sale.",
+    ogTitle: "Olive1 | Hikaru's Olive, extra virgin olive oil from Shodoshima, Japan",
     ogDescription: "Extra virgin olive oil from Shodoshima, Japan, picked and pressed this year. 36 bottles on sale.",
   },
   topbar: { lead: "On sale ─ ", strong: "Hikaru's Olive, 36 bottles", rest: ". This year's Japanese olive oil, hand-picked on Shodoshima." },
   hero: {
-    eng: "Tokyo Specialty EVOO",
-    h1a: "Olive oil has a ",
-    h1hl: "season",
-    h1b: ".",
+    eng: "Shodoshima · 2026",
+    h1a: "This year's Shodoshima oil, ",
+    h1hl: "36",
+    h1b: " bottles.",
     lead: "Extra virgin olive oil is olive juice. It starts changing the moment it is pressed, closer to fresh produce than to a pantry staple. Once opened, air gets in and the aroma slowly goes flat. Two months is the mark. So the bottle holds what you can finish in two months. This year's fresh oil, from Shodoshima.",
     ctaPrimary: "See the reservation page",
     ctaGhost: "See the journey",
     chips: ["Only oil I have tasted and chosen", "Acidity and peroxide value measured", "Straight from the mill"],
-    imgAlt: "Old olive trees on Shodoshima",
+    imgAlt: "The sea and town seen from an olive hillside on Shodoshima",
     badgePrefix: "📍 ",
     badgePlace: "Shodoshima",
   },

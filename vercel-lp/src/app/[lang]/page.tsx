@@ -70,7 +70,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           {/* 畑の写真は瓶のすぐ下へ */}
           <div className="wrap hero-media">
             <div className="media">
-              <Image src="/images/hero-grove-shodoshima.jpg" alt={t.hero.imgAlt} fill sizes="(max-width: 1180px) 100vw, 1100px" />
+              <Image src="/images/hero-shodoshima-sea.jpg" alt={t.hero.imgAlt} fill sizes="(max-width: 1180px) 100vw, 1100px" />
             </div>
             <div className="hero-badge">
               {t.hero.badgePrefix}
@@ -103,8 +103,46 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           </div>
         </section>
 
+        {/* SECTION: 今年の一本（初回SKU＝国産） */}
+        <section className="section" id="oils">
+          <div className="wrap">
+            <div className="oils-head">
+              <div>
+                <p className="label">{t.oils.label}</p>
+                <h2>{t.oils.title}</h2>
+              </div>
+              <div className="oils-note">{t.oils.note}</div>
+            </div>
+            <div className="first-bottle">
+              <div className="fb-media fb-bottle">
+                <Bottle alt={t.oils.imgAlt} sizes="(max-width: 860px) 130px, 170px" />
+              </div>
+              <div className="fb-body">
+                <ul className="fb-spec">
+                  {t.oils.spec.map((row) => (
+                    <li key={row.k}>
+                      <span>{row.k}</span>
+                      <b>{row.v}</b>
+                    </li>
+                  ))}
+                </ul>
+                <p className="fb-note">{t.oils.body}</p>
+                <div className="hero-cta">
+                  {/* このページでオレンジのボタンは「予約」の1つだけ */}
+                  <a href="#club" className="btn btn-ghost">
+                    {t.oils.cta}
+                  </a>
+                  <Link href={L("/reserve")} className="btn btn-accent">
+                    {t.oils.reserveCta}
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* SECTION: transparency (numbers block) */}
-        <section className="section" id="transparency">
+        <section className="section tinted" id="transparency">
           <div className="wrap">
             <p className="label">{t.transparency.label}</p>
             <h2>{t.transparency.title}</h2>
@@ -150,44 +188,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
                 <div className="seal">LAB REPORT</div>
                 <figcaption>{t.transparency.coaCaption}</figcaption>
               </figure>
-            </div>
-          </div>
-        </section>
-
-        {/* SECTION: 今年の一本（初回SKU＝国産） */}
-        <section className="section tinted" id="oils">
-          <div className="wrap">
-            <div className="oils-head">
-              <div>
-                <p className="label">{t.oils.label}</p>
-                <h2>{t.oils.title}</h2>
-              </div>
-              <div className="oils-note">{t.oils.note}</div>
-            </div>
-            <div className="first-bottle">
-              <div className="fb-media fb-bottle">
-                <Bottle alt={t.oils.imgAlt} sizes="(max-width: 860px) 130px, 170px" />
-              </div>
-              <div className="fb-body">
-                <ul className="fb-spec">
-                  {t.oils.spec.map((row) => (
-                    <li key={row.k}>
-                      <span>{row.k}</span>
-                      <b>{row.v}</b>
-                    </li>
-                  ))}
-                </ul>
-                <p className="fb-note">{t.oils.body}</p>
-                <div className="hero-cta">
-                  {/* このページでオレンジのボタンは「予約」の1つだけ */}
-                  <a href="#club" className="btn btn-ghost">
-                    {t.oils.cta}
-                  </a>
-                  <Link href={L("/reserve")} className="btn btn-accent">
-                    {t.oils.reserveCta}
-                  </Link>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -310,17 +310,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             <figure className="media" style={{ margin: 0 }}>
               <Image src="/images/usage-tkg-evoo.jpg" alt={t.use.imgAlt} fill sizes="(max-width: 860px) 100vw, 46vw" />
             </figure>
-          </div>
-        </section>
-
-        {/* SECTION: voices (gated until real data) */}
-        <section className="section voices">
-          <div className="wrap">
-            <p className="label">{t.voices.label}</p>
-            <h2>{t.voices.title}</h2>
-            <div className="gate">
-              <p>{t.voices.body}</p>
-            </div>
           </div>
         </section>
 
