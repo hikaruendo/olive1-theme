@@ -255,24 +255,24 @@ export function getArticle(lang: Lang, slug: string): Article | undefined {
   return getArticles(lang).find((a) => a.slug === slug);
 }
 
-// 読み物ページの共通文言
+// コラムページの共通文言
 export const journalText = {
   ja: {
-    metaTitle: "読み物｜Olive1 — 目利きのオリーブオイル読本",
-    metaDescription: "良いエクストラバージンオリーブオイルの見分け方、ラベルの読み方、国産の値段、鮮度と保存。数字で選ぶための読み物を、目利きの視点で。",
-    ogTitle: "読み物｜Olive1",
-    ogDescription: "オリーブオイルを数字で選ぶための、目利きの読み物。",
-    label: "Journal ／ 読み物",
-    title: "目利きの読みもの",
+    metaTitle: "コラム｜Olive1 — オリーブオイルの選び方と、知っておきたいこと",
+    metaDescription: "良いエクストラバージンオリーブオイルの見分け方、ラベルの読み方、国産の値段、鮮度と保存。数字で選ぶためのコラムです。",
+    ogTitle: "コラム｜Olive1",
+    ogDescription: "オリーブオイルを数字で選ぶための、Olive1のコラム。",
+    label: "Column ／ コラム",
+    title: "オリーブオイルのコラム",
     lead: "良いオリーブオイルの見分け方から、ラベルの読み方、国産の値段、鮮度の話まで。感想ではなく、数字で選ぶための手がかりを集めました。",
     read: "読む →",
-    articleSuffix: "｜Olive1 読み物",
-    fallbackTitle: "読み物｜Olive1",
-    labelSuffix: " ／ 読み物",
+    articleSuffix: "｜Olive1 コラム",
+    fallbackTitle: "コラム｜Olive1",
+    labelSuffix: " ／ コラム",
     readTime: (m: number) => `読み時間 約${m}分`,
     keepReading: "Keep reading ／ 続けて読む",
     related: "この話のつづき",
-    backToList: "読み物の一覧へ",
+    backToList: "コラムの一覧へ",
   },
   en: {
     metaTitle: "Journal｜Olive1 — Notes on choosing olive oil",

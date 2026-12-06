@@ -192,26 +192,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           </div>
         </section>
 
-        {/* SECTION: first sip (喉テスト) */}
-        <section className="section">
-          <div className="wrap">
-            <div className="sip">
-              <div>
-                <p className="label">{t.sip.label}</p>
-                <h2>{t.sip.title}</h2>
-                <p>{t.sip.body}</p>
-                <p className="fine">{t.sip.fine}</p>
-                <Link href={L("/journal/throat-test")} className="btn btn-primary" style={{ marginTop: 20 }}>
-                  {t.sip.cta}
-                </Link>
-              </div>
-              <div className="sip-visual">
-                <Image src="/images/sip-oil.jpg" alt={t.sip.imgAlt} fill sizes="(max-width: 860px) 100vw, 30vw" />
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* SECTION: journey (videos) */}
         <section className="section journey" id="journey">
           <div className="wrap">

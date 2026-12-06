@@ -6,7 +6,7 @@ const ja = {
     journey: "旅の記録",
     transparency: "品質の見方",
     oils: "今年の一本",
-    journal: "読み物",
+    journal: "コラム",
     club: "クラブ",
     reserve: "予約",
     joinClub: "クラブに入る",
@@ -27,7 +27,7 @@ const ja = {
     legal: "特定商取引法に基づく表記",
     privacy: "プライバシーポリシー",
   },
-  crumb: { home: "ホーム", journal: "読み物", reserve: "予約", aria: "パンくず" },
+  crumb: { home: "ホーム", journal: "コラム", reserve: "予約", aria: "パンくず" },
   waitlist: {
     title: "Olive1クラブに参加する",
     email: "メールアドレス",

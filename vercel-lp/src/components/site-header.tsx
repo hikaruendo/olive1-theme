@@ -22,7 +22,7 @@ export function SiteHeader({ lang }: { lang: Lang }) {
 
   // Absolute (home-anchored) hrefs so the nav works from every route — on
   // /journal a bare "#journey" would resolve against the current path.
-  // トップページの章の並び順（今年の一本→品質の見方→旅の記録→クラブ）に合わせ、別ページ（読み物・予約）はその後ろ
+  // トップページの章の並び順（今年の一本→品質の見方→旅の記録→クラブ）に合わせ、別ページ（コラム・予約）はその後ろ
   const links = [
     { href: href(lang, "/#oils"), label: t.oils },
     { href: href(lang, "/#transparency"), label: t.transparency },
