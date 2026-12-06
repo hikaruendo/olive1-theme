@@ -22,7 +22,7 @@ const ja = {
     label: "Reserve ／ 予約",
     h1a: "最後の仕上げに",
     h1b: "ひとかけ。",
-    lead: `2026年秋、小豆島で、私たちが収穫して搾油した純国産エキストラバージンオリーブオイルです。収穫のあいだ毎日搾ってタンクに貯め、11月18日に一度だけ瓶に詰めました。${product.bottles}本。`,
+    lead: `2026年秋、小豆島で、私たちが収穫して搾油した純国産エキストラバージンオリーブオイルです。優しさの中に、爽やかでパンチのある味になりました。`,
     facts: {
       harvest: "収穫・搾油",
       bottling: "瓶詰め",
@@ -153,7 +153,7 @@ const en: typeof ja = {
     label: "Reserve",
     h1a: "A last drizzle,",
     h1b: "to finish.",
-    lead: `Extra virgin olive oil from Shodoshima, Japan. We picked the olives and pressed them here in autumn 2026. During the harvest the oil was pressed daily and kept in a tank, then bottled once, on November 18. ${product.bottles} bottles.`,
+    lead: `Extra virgin olive oil from Shodoshima, Japan. We picked the olives and pressed them here in autumn 2026. Gentle at first, then fresh, with a little kick.`,
     facts: {
       harvest: "Harvest and pressing",
       bottling: "Bottling",
