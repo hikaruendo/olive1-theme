@@ -5,11 +5,11 @@ const ja = {
   meta: {
     title: "Olive1 | 見えるEVOO、毎日のごはんに｜スペシャルティ エクストラバージンオリーブオイル",
     description:
-      "ポリフェノール量・酸度・収穫年を、測定法まで添えてラベルに公開する、東京発のスペシャルティEVOO（エクストラバージンオリーブオイル）。産地を自分の足で確かめる旅ごと公開中。事前登録受付中。",
+      "小豆島で摘んで搾った、今年の国産エキストラバージンオリーブオイル。自分で飲んで選び、酸度と過酸化物価を測って載せています。36本を販売中。",
     ogTitle: "Olive1 | 見えるEVOO、毎日のごはんに",
-    ogDescription: "数値を公開し、産地を自分の足で確かめて届ける、東京発のスペシャルティEVOO。事前登録受付中。",
+    ogDescription: "小豆島で摘んで搾った、今年の国産エキストラバージンオリーブオイル。36本を販売中。",
   },
-  topbar: { lead: "プレローンチ ─ ", strong: "事前登録受付中", rest: "。小豆島で手摘みした、今年の国産オリーブオイル。" },
+  topbar: { lead: "販売中 ─ ", strong: "Hikaru's Olive 36本", rest: "。小豆島で手摘みした、今年の国産オリーブオイル。" },
   hero: {
     eng: "Tokyo Specialty EVOO",
     h1a: "オリーブオイルは、",
@@ -18,7 +18,7 @@ const ja = {
     lead: "エクストラバージンオリーブオイル（EVOO）は、オリーブの果汁です。搾った瞬間から変わっていく、生鮮に近い食べもの。開けた日からは空気にふれて、香りが少しずつ重くなっていきます。目安は、開けてから2ヶ月。だから、2ヶ月で使い切れる量にしました。今年の搾りたてを、小豆島から。11月18日に詰めました。",
     ctaPrimary: "最前列の席を取る（無料）",
     ctaGhost: "旅を見る",
-    chips: ["収穫年と搾油日を明記", "産地を自分の足で", "2ヶ月で使い切れる量"],
+    chips: ["自分で飲んで選んだ油だけ", "酸度と過酸化物価を測る", "工房から直接お届け"],
     imgAlt: "小豆島のオリーブ古木（Episode 1 の産地）",
     badgePrefix: "📍 Episode 1 ",
     badgePlace: "小豆島",
@@ -50,9 +50,7 @@ const ja = {
   transparency: {
     label: "Transparency ／ 品質の見方",
     title: "ラベルで選べるように",
-    lead: "香りの印象だけでなく、検査結果や収穫情報も判断材料として公開します。ポリフェノールは、喉のピリッとした辛みや苦みのもと。数値は測定方法で変わるので、数字だけでなく“測り方”まで併記します。",
-    notMeasured: "未測定",
-    polyphenolNote: "ポリフェノール（測れていません）",
+    lead: "香りの印象だけでなく、測った数字も判断材料として載せます。ポリフェノールは、喉のピリッとした辛みや苦みのもとです。",
     acidityNote: "酸度（基準は0.8%以下）",
     peroxideNote: "過酸化物価（基準は20以下）",
     phenoAria: "ポリフェノールの目安",
@@ -61,8 +59,8 @@ const ja = {
       { range: "250+", width: "64%", label: "スペシャルティの入口", strong: false },
       { range: "300+", width: "92%", label: "Olive1が探す基準", strong: true },
     ],
-    discAria: "ラベルで公開する項目",
-    disclosure: ["ポリフェノール値", "測定方法", "酸度", "収穫年", "産地・品種", "搾油日"],
+    discAria: "公開している項目",
+    disclosure: ["酸度", "過酸化物価", "測った道具", "産地", "搾った年月", "瓶詰め日"],
     note: "※小豆島の工房の測定器（CDR MiniFood）で測った数字です。",
     more: "品質の見方をもっと読む",
     coaAlt: "エクストラバージンオリーブオイルの検査分析書（CoA）の例。酸度やUV値を記載",
@@ -83,7 +81,7 @@ const ja = {
       { k: "検査値", v: "酸度 0.10%・過酸化物価 7.9 meq/kg" },
     ],
     body: "今年穫れた実を、島で搾って、そのままお届けします。寝かせません。いいオイルほど、使い切れずに残すのがいちばんもったいない。だから、使い切れる量にしました。1回にティースプーン1杯、食べる直前にたらして、開けてから2ヶ月くらいです。",
-    cta: "入荷の知らせを受け取る",
+    cta: "次の油の知らせを受け取る",
     reserveCta: "予約ページを見る",
   },
   sip: {
@@ -127,7 +125,7 @@ const ja = {
     label: "Olive1 Club",
     h2a: "先に知れる、",
     h2b: "食べるのが好きな人のクラブ。",
-    body: "産地を探す旅の続き、初回ロットの入荷日・価格・検査値が決まったタイミングの先行案内をお届けします。まずは一緒に選ぶための、小さな案内所みたいな場所です。",
+    body: "産地を探す旅の続きと、次の油の先行案内をお届けします。まずは一緒に選ぶための、小さな案内所みたいな場所です。",
   },
   journal: {
     label: "Journal ／ 読み物",
@@ -145,16 +143,16 @@ const ja = {
   },
   voices: {
     label: "Voices ／ お客様の声",
-    title: "声は、ローンチのあとで。",
-    body: "まだ一本も出していないので、ここに載せられる声はありません。実際に使った方の感想は、商品が届いてから、いただいたまま載せます。良かったところも、そうでないところも。",
+    title: "声は、届いたあとで。",
+    body: "まだお届け前なので、ここに載せられる声はありません。実際に使った方の感想は、商品が届いてから、いただいたまま載せます。良かったところも、そうでないところも。",
   },
   faq: {
     label: "FAQ ／ よくある質問",
     title: "買う前の、気になるところ。",
     items: [
       {
-        q: "なぜ、まだ買えないのですか？",
-        a: "販売が12月上旬からだからです。10月から小豆島で摘んで搾ってきた油は、11月18日に瓶に詰めました。クラブのメールでいちばん先にお知らせします。",
+        q: "どこで買えますか？",
+        a: "このサイトの予約ページで販売しています。全部で36本です。",
         open: true,
       },
       {
@@ -162,8 +160,8 @@ const ja = {
         a: "行きました。2026年6月に畑と搾油所を見学し、10月からは小豆島のオリーブ農家に住み込んで、収穫と搾油に加わっています。見てきたことは、このサイトとInstagramにそのまま出しています。",
       },
       {
-        q: "ポリフェノールの数値は、どうやって測っていますか？",
-        a: "総ポリフェノール、HPLC、NMRなど測定方法で数値が変わります。だからラベルと商品ページには、数字だけでなく“測定方法と測定月”まで併記します。",
+        q: "数値は、どうやって測っていますか？",
+        a: "小豆島の工房の測定器（CDR MiniFood）で、酸度と過酸化物価を測りました。",
       },
       {
         q: "いつ届きますか？",
@@ -171,7 +169,7 @@ const ja = {
       },
       {
         q: "どのくらいの量ですか？",
-        a: "開けてから2ヶ月で使い切れる量にします。1回にティースプーン1杯、ほぼ毎日使って2ヶ月で空になるくらいが目安です。正確な容量は、搾ってから価格と一緒にお知らせします。",
+        a: "1本105gです。1回にティースプーン1杯、ほぼ毎日使って2ヶ月で空になるくらいの量にしました。",
       },
       {
         q: "なぜ2ヶ月なのですか？",
@@ -182,8 +180,8 @@ const ja = {
         a: "はい。メールはいつでも解除できます。しつこい案内は送りません。将来クラブが定期便になっても、スキップ・解約は自由な設計にします。",
       },
       {
-        q: "価格帯は？",
-        a: "一本目は国産の搾りたてで、数量も限られるため、気軽な普段使いの価格にはなりません。新茶の初摘みのような、年に一度のものと考えていただくのが近いと思います。確定価格は初回ロットと一緒にご案内します。",
+        q: "価格は？",
+        a: "1本105gで、税込5,000円です。国産の搾りたてで数も限られるため、気軽な普段使いの価格ではありません。新茶の初摘みのような、年に一度のものと考えていただくのが近いと思います。",
       },
     ] as { q: string; a: string; open?: boolean }[],
   },
@@ -198,11 +196,11 @@ const en: typeof ja = {
   meta: {
     title: "Olive1 | Olive oil you can read | Specialty extra virgin olive oil from Tokyo",
     description:
-      "Specialty extra virgin olive oil from Tokyo. Polyphenols, acidity and harvest year go on the label, with the test method next to each number. The search for origins is published as it happens. Pre-registration open.",
+      "Extra virgin olive oil from Shodoshima, Japan, picked and pressed this year. Tasted and chosen by me, with acidity and peroxide value measured and published. 36 bottles on sale. as it happens. Pre-registration open.",
     ogTitle: "Olive1 | Olive oil you can read",
-    ogDescription: "Lab numbers on the label, origins checked in person. Specialty extra virgin olive oil from Tokyo. Pre-registration open.",
+    ogDescription: "Extra virgin olive oil from Shodoshima, Japan, picked and pressed this year. 36 bottles on sale.",
   },
-  topbar: { lead: "Pre-launch ─ ", strong: "pre-registration open", rest: ". This year's Japanese olive oil, hand-picked on Shodoshima." },
+  topbar: { lead: "On sale ─ ", strong: "Hikaru's Olive, 36 bottles", rest: ". This year's Japanese olive oil, hand-picked on Shodoshima." },
   hero: {
     eng: "Tokyo Specialty EVOO",
     h1a: "Olive oil has a ",
@@ -211,7 +209,7 @@ const en: typeof ja = {
     lead: "Extra virgin olive oil is olive juice. It starts changing the moment it is pressed, closer to fresh produce than to a pantry staple. Once opened, air gets in and the aroma slowly goes flat. Two months is the mark. So the bottle holds what you can finish in two months. This year's fresh oil, from Shodoshima, bottled on November 18.",
     ctaPrimary: "Take a front-row seat (free)",
     ctaGhost: "See the journey",
-    chips: ["Harvest year and pressing date on the label", "Origins checked in person", "A bottle you finish in two months"],
+    chips: ["Only oil I have tasted and chosen", "Acidity and peroxide value measured", "Straight from the mill"],
     imgAlt: "Old olive trees on Shodoshima, the origin in Episode 1",
     badgePrefix: "📍 Episode 1 ",
     badgePlace: "Shodoshima",
@@ -243,9 +241,7 @@ const en: typeof ja = {
   transparency: {
     label: "Transparency ／ Reading quality",
     title: "So you can choose from the label",
-    lead: "Beyond how it smells, you get the lab results and the harvest details. Polyphenols are what give the peppery catch in the throat and the bitterness. Their numbers depend on the test method, so the method is printed next to the figure.",
-    notMeasured: "Not measured",
-    polyphenolNote: "Polyphenols (not measured yet)",
+    lead: "Beyond how it smells, the measured numbers are here too. Polyphenols are what give the peppery catch in the throat and the bitterness.",
     acidityNote: "Free acidity (limit: 0.8%)",
     peroxideNote: "Peroxide value (limit: 20)",
     phenoAria: "Polyphenol reference scale",
@@ -254,8 +250,8 @@ const en: typeof ja = {
       { range: "250+", width: "64%", label: "Where specialty begins", strong: false },
       { range: "300+", width: "92%", label: "What Olive1 looks for", strong: true },
     ],
-    discAria: "Items published on the label",
-    disclosure: ["Polyphenols", "Test method", "Free acidity", "Harvest year", "Origin and variety", "Pressing date"],
+    discAria: "What is published",
+    disclosure: ["Free acidity", "Peroxide value", "The reader used", "Origin", "Month pressed", "Bottling date"],
     note: "Measured with the reader at the mill on Shodoshima (CDR MiniFood).",
     more: "Read more on reading quality",
     coaAlt: "A certificate of analysis (CoA) for extra virgin olive oil showing acidity and UV values",
@@ -276,7 +272,7 @@ const en: typeof ja = {
       { k: "Lab results", v: "Acidity 0.10%, peroxide value 7.9 meq/kg" },
     ],
     body: "This year's olives, pressed on the island and sent to you as they are. No aging. With good oil, the worst outcome is a half-finished bottle going stale. So the bottle is sized to be finished. One teaspoon, added just before eating, lasts about two months.",
-    cta: "Get the release notice",
+    cta: "Hear about the next oil",
     reserveCta: "See the reservation page",
   },
   sip: {
@@ -320,7 +316,7 @@ const en: typeof ja = {
     label: "Olive1 Club",
     h2a: "A club for people who love to eat,",
     h2b: "and like to hear first.",
-    body: "Updates from the search for origins, and early notice when the first lot has a date, a price and lab results. For now, a small information desk for choosing together.",
+    body: "Updates from the search for origins, and early notice of the next oil. For now, a small information desk for choosing together.",
   },
   journal: {
     label: "Journal ／ Reading",
@@ -338,16 +334,16 @@ const en: typeof ja = {
   },
   voices: {
     label: "Voices ／ From customers",
-    title: "Voices come after the launch.",
-    body: "Not a single bottle has shipped, so there is nothing to show here yet. Once the oil arrives, what people say goes up as they said it. The good and the not so good.",
+    title: "Voices come after delivery.",
+    body: "Nothing has been delivered yet, so there is nothing to show here. Once the oil arrives, what people say goes up as they said it. The good and the not so good.",
   },
   faq: {
     label: "FAQ",
     title: "Things to know before you buy.",
     items: [
       {
-        q: "Why can't I buy it yet?",
-        a: "Because it goes on sale in early December. The oil picked and pressed on Shodoshima since October was bottled on November 18. Club members hear first by email.",
+        q: "Where can I buy it?",
+        a: "On the reservation page of this site. There are 36 bottles in all.",
         open: true,
       },
       {
@@ -355,8 +351,8 @@ const en: typeof ja = {
         a: "Yes. I visited the groves and the mill in June 2026, and since October I have been living at an olive farm on Shodoshima, taking part in the harvest and pressing. What I saw is on this site and on Instagram as it is.",
       },
       {
-        q: "How are the polyphenol numbers measured?",
-        a: "The figure changes with the method: total polyphenols, HPLC, NMR. So the label and the product page carry the test method and the month of testing, not just the number.",
+        q: "How were the numbers measured?",
+        a: "Acidity and peroxide value were measured with the reader at the mill on Shodoshima (CDR MiniFood).",
       },
       {
         q: "When will it arrive?",
@@ -364,7 +360,7 @@ const en: typeof ja = {
       },
       {
         q: "How much oil is in a bottle?",
-        a: "Enough to finish within two months of opening. One teaspoon a day, most days, empties it in about two months. The exact volume is announced with the price, after pressing.",
+        a: "105 g. One teaspoon a day, most days, empties it in about two months.",
       },
       {
         q: "Why two months?",
@@ -375,8 +371,8 @@ const en: typeof ja = {
         a: "Yes. Unsubscribe any time. No pushy emails. If the club ever becomes a subscription, skipping and cancelling will stay free.",
       },
       {
-        q: "What will it cost?",
-        a: "The first bottle is fresh Japanese oil in a very small quantity, so it will not be an everyday price. Think of it as a once-a-year thing, like the first tea of spring. The final price is announced with the first lot.",
+        q: "How much is it?",
+        a: "105 g for 5,000 yen with tax. Fresh Japanese oil in a small quantity, so it is not an everyday price. Think of it as a once-a-year thing, like the first tea of spring.",
       },
     ],
   },

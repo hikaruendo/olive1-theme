@@ -252,7 +252,7 @@ h1,
   height: auto;
 }
 .brand small {
-  color: var(--blue);
+  color: var(--ink);
   font-size: 1em;
 }
 .nav-links {
@@ -1987,11 +1987,11 @@ footer a:hover {
   margin: 0;
   color: var(--ink);
 }
-/* ラベル付きの瓶の写真（components/bottle.tsx）。写真は 414×1400 */
+/* ラベル付きの瓶の写真（components/bottle.tsx）。写真は 560×1600 */
 .bottle {
   position: relative;
   margin: 0;
-  aspect-ratio: 414 / 1400;
+  aspect-ratio: 560 / 1600;
   flex: 0 0 auto;
 }
 .bottle img {

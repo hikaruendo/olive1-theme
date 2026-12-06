@@ -43,7 +43,7 @@ const ja = {
   clubCta: {
     label: "Olive1 Club",
     title: "数字で選べる一本を、いちばん先に。",
-    body: "産地を探す旅の続きと、初回ロットの入荷日・価格・検査値が決まったタイミングの先行案内をお届けします。",
+    body: "産地を探す旅の続きと、次の油の先行案内をお届けします。",
     button: "クラブに入る（無料）",
   },
 };
@@ -90,7 +90,7 @@ const en: typeof ja = {
   clubCta: {
     label: "Olive1 Club",
     title: "The first to hear about a bottle you can judge by its numbers.",
-    body: "Updates from the search for origins, and early notice when the first lot has a date, a price and lab results.",
+    body: "Updates from the search for origins, and early notice of the next oil.",
     button: "Join the club (free)",
   },
 };
