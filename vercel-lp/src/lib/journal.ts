@@ -215,7 +215,7 @@ export const articles: Article[] = [
     cat: "STORAGE",
     title: "流通で劣化する話：光・熱・時間",
     dek: "オリーブオイルは生鮮品です。搾ってから手元に届くまで、そして開封後の保存で、鮮度もポリフェノールも変わります。",
-    hero: "/images/mill-fresh-oil.jpg",
+    hero: "/images/shipping-box-bottles.jpg",
     readMin: 4,
     keywords: ["オリーブオイル 保存", "劣化", "鮮度", "使い方", "健康効果"],
     blocks: [

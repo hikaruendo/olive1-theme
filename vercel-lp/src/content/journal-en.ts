@@ -196,7 +196,7 @@ export const articlesEn: Article[] = [
     cat: "STORAGE",
     title: "How oil goes stale on the way to you: light, heat, time",
     dek: "Olive oil is fresh produce. Between the press and your kitchen, and after opening, both freshness and polyphenols change.",
-    hero: "/images/mill-fresh-oil.jpg",
+    hero: "/images/shipping-box-bottles.jpg",
     readMin: 4,
     keywords: ["olive oil storage", "deterioration", "freshness", "how to use", "health"],
     blocks: [
