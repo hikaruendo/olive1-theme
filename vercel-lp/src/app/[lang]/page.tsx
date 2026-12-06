@@ -231,7 +231,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
               {t.journey.clips.map((clip) => (
                 <figure className="clip" key={clip.src}>
                   <div className="vid">
-                    {/* 素材は 1280x720 のものだけ。低解像度・縦横比の合わないクリップは引き伸ばしになるので載せない */}
+                    {/* 素材は 540x720（3:4）。引き伸ばさない */}
                     <video src={clip.src} poster={clip.poster} autoPlay muted loop playsInline preload="metadata" />
                   </div>
                   <figcaption>

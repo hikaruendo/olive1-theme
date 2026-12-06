@@ -774,9 +774,9 @@ h1,
 }
 .clip .vid {
   position: relative;
-  /* 素材はすべて 1280x720。セルも 16:9 にして、切り抜きも引き伸ばしもせず
-     元の画角のまま表示する。 */
-  aspect-ratio: 16 / 9;
+  /* 素材は 540x720（3:4）。元の 1280x720 は縦の動画を横に引き伸ばしていたので、
+     2026-12-06 に正しい比率に戻し、第2話の写真と同じ 3:4 にそろえた。 */
+  aspect-ratio: 3 / 4;
   border-radius: var(--r);
   overflow: hidden;
   background: var(--fill);
