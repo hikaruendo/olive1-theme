@@ -28,7 +28,7 @@ const ja = {
       k: "商品代金以外に必要な料金",
       v: `送料：発送の場合、全国一律 ${shipping}（1回の発送につき）。商品代金の合計が ${free} 以上の場合は、送料がかかりません。手渡しの場合も送料がかかりません。\n振込手数料：銀行振込の場合、お客様のご負担です。`,
     },
-    { k: "お支払い方法", v: "銀行振込、クレジットカード、PayPay（いずれも Stripe）" },
+    { k: "お支払い方法", v: "銀行振込、クレジットカード、PayPay" },
     {
       k: "お支払いの時期",
       v: `銀行振込：ご注文から${product.payDays}日以内。期限までに入金を確認できない場合、ご注文は取り消しになります。\nクレジットカード・PayPay：ご注文のあとに進む決済ページで、その場で決済されます。`,
@@ -72,7 +72,7 @@ const en: typeof ja = {
       k: "Other charges",
       v: `Shipping: a flat ${shipping} within Japan per shipment. Orders of ${free} or more ship free. No shipping charge for hand delivery.\nBank transfer fees: paid by the customer.`,
     },
-    { k: "Payment methods", v: "Bank transfer (Japanese bank), card or PayPay (Stripe)" },
+    { k: "Payment methods", v: "Bank transfer (Japanese bank), card or PayPay" },
     {
       k: "When you pay",
       v: `Bank transfer: within ${product.payDays} days of ordering. If the payment is not confirmed by then, the order is cancelled.\nCard or PayPay: charged on the payment page that follows the reservation.`,
