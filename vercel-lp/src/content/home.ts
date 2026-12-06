@@ -19,8 +19,8 @@ const ja = {
     ctaPrimary: "予約ページを見る",
     ctaGhost: "旅を見る",
     chips: ["自分で飲んで選んだ油だけ", "酸度と過酸化物価を測る", "工房から直接お届け"],
-    imgAlt: "小豆島のオリーブ古木（Episode 1 の産地）",
-    badgePrefix: "📍 Episode 1 ",
+    imgAlt: "小豆島のオリーブ古木",
+    badgePrefix: "📍 ",
     badgePlace: "小豆島",
   },
   promise: {
@@ -89,16 +89,8 @@ const ja = {
   journey: {
     label: "The Journey",
     heading: "旅の記録",
-    title: "第1話 小豆島",
-    lead: "2026年6月、日本最大のオリーブ産地・小豆島へ。フェリーで海を渡り、畑を歩き、搾油機を見て、同じテーブルで何本も飲み比べました。6月は収穫の時期ではないので、手摘みも搾りたてもこのときは撮れていません。秋の収穫は第2話で。その先は地中海の産地へ。",
-    reelCaption: "第1話ダイジェスト（動画）",
-    clips: [
-      { src: "/videos/journey-ferry.mp4", poster: "/images/posters/journey-ferry.jpg", num: "01", caption: "フェリーで島へ" },
-      { src: "/videos/journey-grove.mp4", poster: "/images/posters/journey-grove.jpg", num: "02", caption: "畑を歩く" },
-      { src: "/videos/journey-mill.mp4", poster: "/images/posters/journey-mill.jpg", num: "03", caption: "搾油機を見る" },
-    ],
-    ep2Title: "第2話 収穫",
-    ep2Body: "2026年10月、ふたたび小豆島へ。畑で青い実を摘むところから、工房の搾油機を通って搾りたての油になるまでを、ひと続きで見てきました。",
+    ep2Title: "小豆島",
+    ep2Body: "2026年10月から、小豆島のオリーブ農家で。畑で青い実を摘むところから、工房の搾油機を通って搾りたての油になるまでを、ひと続きで見てきました。",
     photos: [
       { src: "/images/harvest-picking.jpg", num: "01", caption: "枝から摘む", alt: "小豆島の畑で、枝についた青いオリーブの実を手で摘む" },
       { src: "/images/harvest-crate.jpg", num: "02", caption: "カゴいっぱいの実", alt: "収穫した青いオリーブの実で満たされたオレンジのカゴ" },
@@ -106,14 +98,6 @@ const ja = {
       { src: "/images/fresh-oil-bottle.jpg", num: "04", caption: "搾りたて", alt: "工房で、透明の小瓶に入れた黄緑色のオリーブオイルを、手に持って見せる" },
     ],
     cta: "旅の記録を全部見る（Instagram）",
-  },
-  about: {
-    label: "About ／ 考え方",
-    title: "途中から見せている理由",
-    p1: "2026年の春、Olive1に売る油はありませんでした。あったのは、産地に行って自分の目で選ぶ、という決めごとだけ。それを隠さず、選んでいく途中から見せてきました。",
-    p2: "10月からは小豆島のオリーブ農家に住み込み、朝から夕方まで実を摘んで、搾ってきました。酸度と過酸化物価は測って、このページに書きました。",
-    cta: "考え方を読む",
-    imgAlt: "小豆島で枝についた若い実を確かめる手元",
   },
   club: {
     label: "Olive1 Club",
@@ -204,8 +188,8 @@ const en: typeof ja = {
     ctaPrimary: "See the reservation page",
     ctaGhost: "See the journey",
     chips: ["Only oil I have tasted and chosen", "Acidity and peroxide value measured", "Straight from the mill"],
-    imgAlt: "Old olive trees on Shodoshima, the origin in Episode 1",
-    badgePrefix: "📍 Episode 1 ",
+    imgAlt: "Old olive trees on Shodoshima",
+    badgePrefix: "📍 ",
     badgePlace: "Shodoshima",
   },
   promise: {
@@ -274,16 +258,8 @@ const en: typeof ja = {
   journey: {
     label: "The Journey",
     heading: "The record",
-    title: "Episode 1: Shodoshima",
-    lead: "June 2026, to Shodoshima, Japan's largest olive-growing island. I took the ferry, walked the groves, saw the mill and tasted bottle after bottle at the same table. June is not harvest season, so there is no picking and no fresh oil in this episode. The autumn harvest is Episode 2. After that, the Mediterranean.",
-    reelCaption: "Episode 1 digest (video)",
-    clips: [
-      { src: "/videos/journey-ferry.mp4", poster: "/images/posters/journey-ferry.jpg", num: "01", caption: "Ferry to the island" },
-      { src: "/videos/journey-grove.mp4", poster: "/images/posters/journey-grove.jpg", num: "02", caption: "Walking the grove" },
-      { src: "/videos/journey-mill.mp4", poster: "/images/posters/journey-mill.jpg", num: "03", caption: "Inside the mill" },
-    ],
-    ep2Title: "Episode 2: Harvest",
-    ep2Body: "October 2026, back on Shodoshima. From picking green olives in the grove, through the mill, to fresh oil. One continuous process, seen end to end.",
+    ep2Title: "Shodoshima",
+    ep2Body: "From October 2026, at an olive farm on Shodoshima. From picking green olives in the grove, through the mill, to fresh oil. One continuous process, seen end to end.",
     photos: [
       { src: "/images/harvest-picking.jpg", num: "01", caption: "Picked from the branch", alt: "Hand-picking green olives from a branch in a Shodoshima grove" },
       { src: "/images/harvest-crate.jpg", num: "02", caption: "A crate full", alt: "An orange crate filled with freshly picked green olives" },
@@ -291,14 +267,6 @@ const en: typeof ja = {
       { src: "/images/fresh-oil-bottle.jpg", num: "04", caption: "Fresh from the press", alt: "A small clear bottle of yellow-green olive oil held up at the mill" },
     ],
     cta: "See the whole record (Instagram)",
-  },
-  about: {
-    label: "About ／ Our thinking",
-    title: "Why this is shown mid-way",
-    p1: "In spring 2026, Olive1 had no oil to sell. All it had was one rule: go to the origin and choose with your own eyes. Instead of hiding that, the choosing has been shown as it happened.",
-    p2: "Since October I have been living and working at an olive farm on Shodoshima, picking from morning to evening and pressing. Acidity and peroxide value have been measured and are on this page.",
-    cta: "Read our thinking",
-    imgAlt: "Hands checking young olives on a branch on Shodoshima",
   },
   club: {
     label: "Olive1 Club",

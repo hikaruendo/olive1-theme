@@ -215,36 +215,13 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         {/* SECTION: journey (videos) */}
         <section className="section journey" id="journey">
           <div className="wrap">
-            <div className="journey-top">
-              <div className="journey-intro">
-                <p className="label">{t.journey.label}</p>
-                <h2>{t.journey.heading}</h2>
-                <h3 className="ep-title">{t.journey.title}</h3>
-                <p className="lead">{t.journey.lead}</p>
-              </div>
-              <figure className="journey-reel">
-                <video src="/videos/reel-journey.mp4" poster="/images/posters/reel-journey.jpg" controls muted playsInline preload="none" />
-                <figcaption>{t.journey.reelCaption}</figcaption>
-              </figure>
-            </div>
-            <div className="clips">
-              {t.journey.clips.map((clip) => (
-                <figure className="clip" key={clip.src}>
-                  <div className="vid">
-                    {/* 素材は 540x720（3:4）。引き伸ばさない */}
-                    <video src={clip.src} poster={clip.poster} autoPlay muted loop playsInline preload="metadata" />
-                  </div>
-                  <figcaption>
-                    <b>{clip.num}</b> {clip.caption}
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
+            <p className="label">{t.journey.label}</p>
+            <h2>{t.journey.heading}</h2>
             <div className="episode2">
               <h3 className="ep-title">{t.journey.ep2Title}</h3>
               <p>{t.journey.ep2Body}</p>
               <div className="harvest-photos">
-                {/* 第2話（2026年10月の収穫）。他社のラベルや人の顔が映らないものだけ */}
+                {/* 小豆島（2026年10〜11月の収穫と搾油）。他社のラベルや人の顔が映らないものだけ */}
                 {t.journey.photos.map((photo) => (
                   <figure className="clip" key={photo.src}>
                     <div className="photo">
@@ -266,24 +243,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             >
               {t.journey.cta}
             </a>
-          </div>
-        </section>
-
-        {/* SECTION: about */}
-        <section className="section tinted about" id="about">
-          <div className="wrap about-grid">
-            <figure className="media" style={{ margin: 0 }}>
-              <Image src="/images/shodoshima-hands-olives.jpg" alt={t.about.imgAlt} fill sizes="(max-width: 860px) 100vw, 40vw" />
-            </figure>
-            <div>
-              <p className="label">{t.about.label}</p>
-              <h2>{t.about.title}</h2>
-              <p>{t.about.p1}</p>
-              <p>{t.about.p2}</p>
-              <Link href={L("/journal")} className="btn btn-ghost">
-                {t.about.cta}
-              </Link>
-            </div>
           </div>
         </section>
 

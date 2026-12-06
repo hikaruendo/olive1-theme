@@ -31,7 +31,6 @@ export function SiteFooter({ lang }: { lang: Lang }) {
             <ul>
               <li><Link href={href(lang, "/#club")}>{t.footer.joinClub}</Link></li>
               <li><Link href={href(lang, "/#faq")}>{t.footer.faq}</Link></li>
-              <li><Link href={href(lang, "/#about")}>{t.footer.about}</Link></li>
             </ul>
           </div>
           <div>
