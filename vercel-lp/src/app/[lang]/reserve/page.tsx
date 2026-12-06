@@ -66,8 +66,6 @@ export default async function ReservePage({ params }: { params: Promise<Params> 
             <div className="reserve-copy">
               <p className="label">{t.page.label}</p>
               <h1>
-                {t.page.h1Prefix}
-                {t.product.bottlingLabel}
                 {t.page.h1a}
                 <br />
                 {t.page.h1b}
@@ -75,7 +73,9 @@ export default async function ReservePage({ params }: { params: Promise<Params> 
               <p className="lead">{t.page.lead}</p>
               {/* ラベル付きの瓶。content/reserve.ts の page.design（「デザイン作成中…」）はもう出していない */}
               <div className="reserve-visual">
-                <Bottle alt={`${product.name} ${product.size}`} sizes="110px" priority />
+                <div className="bottle-card">
+                  <Bottle alt={`${product.name} ${product.size}`} sizes="110px" priority />
+                </div>
                 <Image
                   className="hero-title"
                   src="/images/brand/title_hikarus_olive.png"

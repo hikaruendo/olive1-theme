@@ -47,9 +47,9 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
               </h1>
               <p className="lead">{t.hero.lead}</p>
               <div className="hero-cta">
-                <a href="#club" className="btn btn-primary">
+                <Link href={L("/reserve")} className="btn btn-primary">
                   {t.hero.ctaPrimary}
-                </a>
+                </Link>
                 <a href="#journey" className="btn btn-ghost">
                   {t.hero.ctaGhost}
                 </a>
@@ -62,24 +62,17 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
                 ))}
               </div>
             </div>
-            {/* 最初の画面＝白地にラベル付きの瓶。題字は鉄崎さんの手書きの画像 */}
+            {/* 最初の画面＝白地にラベル付きの瓶（題字は 2026-12-06 に外した） */}
             <div className="hero-bottle">
-              <Bottle alt={`${product.name} ${product.size}`} sizes="(max-width: 860px) 110px, 150px" priority />
-              <Image
-                className="hero-title"
-                src="/images/brand/title_hikarus_olive.png"
-                alt={product.name}
-                width={781}
-                height={473}
-                sizes="(max-width: 860px) 150px, 280px"
-                priority
-              />
+              <div className="bottle-card">
+                <Bottle alt={`${product.name} ${product.size}`} sizes="(max-width: 860px) 110px, 150px" priority />
+              </div>
             </div>
           </div>
           {/* 畑の写真は瓶のすぐ下へ */}
           <div className="wrap hero-media">
             <div className="media">
-              <Image src="/images/hero-grove-shodoshima.jpg" alt={t.hero.imgAlt} fill sizes="(max-width: 1180px) 100vw, 1100px" />
+              <Image src="/images/hero-shodoshima-sea.jpg" alt={t.hero.imgAlt} fill sizes="(max-width: 1180px) 100vw, 1100px" />
             </div>
             <div className="hero-badge">
               {t.hero.badgePrefix}
@@ -112,77 +105,8 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           </div>
         </section>
 
-        {/* SECTION: transparency (numbers block) */}
-        <section className="section" id="transparency">
-          <div className="wrap">
-            <p className="label">{t.transparency.label}</p>
-            <h2>{t.transparency.title}</h2>
-            <div className="trans-grid">
-              <div>
-                <p className="lead">{t.transparency.lead}</p>
-
-                <div className="stat-row">
-                  <div className="stat">
-                    <div className="k">Acidity</div>
-                    <div className="v">
-                      0.10
-                      <small> %</small>
-                    </div>
-                    <div className="n">{t.transparency.acidityNote}</div>
-                  </div>
-                  <div className="stat">
-                    <div className="k">Peroxide</div>
-                    <div className="v">
-                      7.9
-                      <small> meq/kg</small>
-                    </div>
-                    <div className="n">{t.transparency.peroxideNote}</div>
-                  </div>
-                  <div className="stat pending">
-                    <div className="k">Polyphenol</div>
-                    <div className="v">{t.transparency.notMeasured}</div>
-                    <div className="n">{t.transparency.polyphenolNote}</div>
-                  </div>
-                </div>
-
-                <div className="pheno" aria-label={t.transparency.phenoAria}>
-                  {t.transparency.phenoScale.map((row) => (
-                    <div className="bar" key={row.range}>
-                      <span className="rng">{row.range}</span>
-                      <div>
-                        <div className="track">
-                          <span className="fill" style={{ width: row.width }} />
-                        </div>
-                        <span className="lb">{row.strong ? <b>{row.label}</b> : row.label}</span>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-
-                <div className="disc" aria-label={t.transparency.discAria}>
-                  {t.transparency.disclosure.map((item) => (
-                    <span key={item}>{item}</span>
-                  ))}
-                </div>
-                <p className="note">{t.transparency.note}</p>
-                <Link href={L("/journal/label-reading")} className="btn btn-ghost" style={{ marginTop: 18 }}>
-                  {t.transparency.more}
-                </Link>
-              </div>
-
-              <figure className="coa">
-                <div className="media">
-                  <Image src="/images/coa-sample.jpg" alt={t.transparency.coaAlt} fill sizes="(max-width: 860px) 100vw, 46vw" />
-                </div>
-                <div className="seal">LAB REPORT</div>
-                <figcaption>{t.transparency.coaCaption}</figcaption>
-              </figure>
-            </div>
-          </div>
-        </section>
-
         {/* SECTION: 今年の一本（初回SKU＝国産） */}
-        <section className="section tinted" id="oils">
+        <section className="section" id="oils">
           <div className="wrap">
             <div className="oils-head">
               <div>
@@ -192,9 +116,9 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
               <div className="oils-note">{t.oils.note}</div>
             </div>
             <div className="first-bottle">
-              <figure className="fb-media">
-                <Image src="/images/harvest-hand-olives.jpg" alt={t.oils.imgAlt} fill sizes="(max-width: 860px) 100vw, 46vw" />
-              </figure>
+              <div className="fb-media fb-bottle">
+                <Bottle alt={t.oils.imgAlt} sizes="(max-width: 860px) 130px, 170px" />
+              </div>
               <div className="fb-body">
                 <ul className="fb-spec">
                   {t.oils.spec.map((row) => (
@@ -219,22 +143,53 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           </div>
         </section>
 
-        {/* SECTION: first sip (喉テスト) */}
-        <section className="section">
+        {/* SECTION: transparency (numbers block) */}
+        <section className="section tinted" id="transparency">
           <div className="wrap">
-            <div className="sip">
+            <p className="label">{t.transparency.label}</p>
+            <h2>{t.transparency.title}</h2>
+            <div className="trans-grid">
               <div>
-                <p className="label">{t.sip.label}</p>
-                <h2>{t.sip.title}</h2>
-                <p>{t.sip.body}</p>
-                <p className="fine">{t.sip.fine}</p>
-                <Link href={L("/journal/throat-test")} className="btn btn-primary" style={{ marginTop: 20 }}>
-                  {t.sip.cta}
+                <p className="lead">{t.transparency.lead}</p>
+
+                <div className="stat-row">
+                  <div className="stat">
+                    <div className="k">Acidity</div>
+                    <div className="v">
+                      0.10
+                      <small> %</small>
+                    </div>
+                    <div className="n">{t.transparency.acidityNote}</div>
+                  </div>
+                  <div className="stat">
+                    <div className="k">Peroxide</div>
+                    <div className="v">
+                      7.9
+                      <small> meq/kg</small>
+                    </div>
+                    <div className="n">{t.transparency.peroxideNote}</div>
+                  </div>
+                </div>
+
+
+                <div className="disc" aria-label={t.transparency.discAria}>
+                  {t.transparency.disclosure.map((item) => (
+                    <span key={item}>{item}</span>
+                  ))}
+                </div>
+                <p className="note">{t.transparency.note}</p>
+                <Link href={L("/journal/label-reading")} className="btn btn-ghost" style={{ marginTop: 18 }}>
+                  {t.transparency.more}
                 </Link>
               </div>
-              <div className="sip-visual">
-                <Image src="/images/sip-oil.jpg" alt={t.sip.imgAlt} fill sizes="(max-width: 860px) 100vw, 30vw" />
-              </div>
+
+              <figure className="coa">
+                <div className="media">
+                  <Image src="/images/coa-sample.jpg" alt={t.transparency.coaAlt} fill sizes="(max-width: 860px) 100vw, 46vw" />
+                </div>
+                <div className="seal">LAB REPORT</div>
+                <figcaption>{t.transparency.coaCaption}</figcaption>
+              </figure>
             </div>
           </div>
         </section>
@@ -242,35 +197,13 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         {/* SECTION: journey (videos) */}
         <section className="section journey" id="journey">
           <div className="wrap">
-            <div className="journey-top">
-              <div className="journey-intro">
-                <p className="label">{t.journey.label}</p>
-                <h2>{t.journey.title}</h2>
-                <p className="lead">{t.journey.lead}</p>
-              </div>
-              <figure className="journey-reel">
-                <video src="/videos/reel-journey.mp4" poster="/images/posters/reel-journey.jpg" controls muted playsInline preload="none" />
-                <figcaption>{t.journey.reelCaption}</figcaption>
-              </figure>
-            </div>
-            <div className="clips">
-              {t.journey.clips.map((clip) => (
-                <figure className="clip" key={clip.src}>
-                  <div className="vid">
-                    {/* 素材は 1280x720 のものだけ。低解像度・縦横比の合わないクリップは引き伸ばしになるので載せない */}
-                    <video src={clip.src} poster={clip.poster} autoPlay muted loop playsInline preload="metadata" />
-                  </div>
-                  <figcaption>
-                    <b>{clip.num}</b> {clip.caption}
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
+            <p className="label">{t.journey.label}</p>
+            <h2>{t.journey.heading}</h2>
             <div className="episode2">
-              <h3>{t.journey.ep2Title}</h3>
+              <h3 className="ep-title">{t.journey.ep2Title}</h3>
               <p>{t.journey.ep2Body}</p>
               <div className="harvest-photos">
-                {/* 第2話（2026年10月の収穫）。他社のラベルや人の顔が映らないものだけ */}
+                {/* 小豆島（2026年10〜11月の収穫と搾油）。他社のラベルや人の顔が映らないものだけ */}
                 {t.journey.photos.map((photo) => (
                   <figure className="clip" key={photo.src}>
                     <div className="photo">
@@ -292,24 +225,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             >
               {t.journey.cta}
             </a>
-          </div>
-        </section>
-
-        {/* SECTION: about */}
-        <section className="section tinted about" id="about">
-          <div className="wrap about-grid">
-            <figure className="media" style={{ margin: 0 }}>
-              <Image src="/images/shodoshima-hands-olives.jpg" alt={t.about.imgAlt} fill sizes="(max-width: 860px) 100vw, 40vw" />
-            </figure>
-            <div>
-              <p className="label">{t.about.label}</p>
-              <h2>{t.about.title}</h2>
-              <p>{t.about.p1}</p>
-              <p>{t.about.p2}</p>
-              <Link href={L("/journal")} className="btn btn-ghost">
-                {t.about.cta}
-              </Link>
-            </div>
           </div>
         </section>
 
@@ -380,17 +295,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           </div>
         </section>
 
-        {/* SECTION: voices (gated until real data) */}
-        <section className="section voices">
-          <div className="wrap">
-            <p className="label">{t.voices.label}</p>
-            <h2>{t.voices.title}</h2>
-            <div className="gate">
-              <p>{t.voices.body}</p>
-            </div>
-          </div>
-        </section>
-
         {/* SECTION: faq */}
         <section className="section tinted" id="faq">
           <div className="wrap">
@@ -415,9 +319,9 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             <Image className="olive-mark" src="/images/brand/olive_black.png" alt="" width={720} height={840} sizes="64px" />
             <p className="label">{t.final.label}</p>
             <h2>{t.final.title}</h2>
-            <a href="#club" className="btn btn-primary">
+            <Link href={L("/reserve")} className="btn btn-primary">
               {t.final.cta}
-            </a>
+            </Link>
           </div>
         </section>
       </main>

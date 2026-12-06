@@ -22,10 +22,10 @@ export function SiteHeader({ lang }: { lang: Lang }) {
 
   // Absolute (home-anchored) hrefs so the nav works from every route — on
   // /journal a bare "#journey" would resolve against the current path.
-  // トップページの章の並び順（品質の見方→今年の一本→旅の記録→クラブ）に合わせ、別ページ（読み物・予約）はその後ろ
+  // トップページの章の並び順（今年の一本→品質の見方→旅の記録→クラブ）に合わせ、別ページ（コラム・予約）はその後ろ
   const links = [
-    { href: href(lang, "/#transparency"), label: t.transparency },
     { href: href(lang, "/#oils"), label: t.oils },
+    { href: href(lang, "/#transparency"), label: t.transparency },
     { href: href(lang, "/#journey"), label: t.journey },
     { href: href(lang, "/#club"), label: t.club },
     { href: href(lang, "/journal"), label: t.journal },
@@ -39,7 +39,7 @@ export function SiteHeader({ lang }: { lang: Lang }) {
     <header className={`site${scrolled ? " scrolled" : ""}`}>
       <div className="wrap nav">
         <Link className="brand" href={href(lang, "/")} onClick={() => setOpen(false)}>
-          <Image className="brand-mark" src="/images/brand/star_yellow.png" alt="" width={1178} height={1504} sizes="32px" priority />
+          <Image className="brand-mark" src="/images/brand/star_black.png" alt="" width={1178} height={1504} sizes="32px" priority />
           <span>
             Olive<small>1</small>
           </span>
@@ -54,8 +54,8 @@ export function SiteHeader({ lang }: { lang: Lang }) {
             {t.switchTo}
           </Link>
         </nav>
-        <Link href={href(lang, "/#club")} className="btn btn-primary">
-          {t.joinClub}
+        <Link href={href(lang, "/reserve")} className="btn btn-primary">
+          {t.reserveCta}
         </Link>
         <button
           className="menu-btn"
@@ -75,8 +75,8 @@ export function SiteHeader({ lang }: { lang: Lang }) {
         <Link href={switchHref} className="lang-switch" hrefLang={otherLang(lang)} onClick={() => setOpen(false)}>
           {t.switchTo}
         </Link>
-        <Link href={href(lang, "/#club")} className="btn btn-primary" onClick={() => setOpen(false)}>
-          {t.joinClub}
+        <Link href={href(lang, "/reserve")} className="btn btn-primary" onClick={() => setOpen(false)}>
+          {t.reserveCta}
         </Link>
       </div>
     </header>

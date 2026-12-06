@@ -11,7 +11,7 @@ export function SiteFooter({ lang }: { lang: Lang }) {
         <div className="foot-grid">
           <div>
             <Link className="brand" href={href(lang, "/#top")}>
-              Olive<span style={{ color: "var(--blue)" }}>1</span>
+              Olive<small>1</small>
             </Link>
             <p className="foot-tagline">{t.footer.tagline}</p>
             <Image className="foot-island" src="/images/brand/island_black.png" alt="" width={1331} height={436} sizes="150px" />
@@ -31,7 +31,6 @@ export function SiteFooter({ lang }: { lang: Lang }) {
             <ul>
               <li><Link href={href(lang, "/#club")}>{t.footer.joinClub}</Link></li>
               <li><Link href={href(lang, "/#faq")}>{t.footer.faq}</Link></li>
-              <li><Link href={href(lang, "/#about")}>{t.footer.about}</Link></li>
             </ul>
           </div>
           <div>

@@ -21,8 +21,8 @@ import { sheetConfigured, sheetReserve } from "@/lib/sheet";
 // 入力エラー・状態のメッセージ。フォームの言語で返す
 const msg = {
   ja: {
-    closed: "予約の受付はまだ始まっていません。",
-    soldout: "今年の分は、すべて予約が入りました。",
+    closed: "販売はまだ始まっていません。",
+    soldout: "今年の分は、売り切れました。",
     name: "お名前を入力してください。",
     email: "メールアドレスを確認してください。",
     qty: (max: number) => `本数は1〜${max}本で選んでください。`,
@@ -31,14 +31,14 @@ const msg = {
     payment: "お支払い方法を選んでください。",
     noCard: "カード・PayPay の決済の準備がまだです。銀行振込を選んでください。",
     noBank: "振込先の設定がまだです。",
-    notConfigured: "予約受付の設定がまだです。",
-    sendFailed: "予約の送信に失敗しました。時間をおいてもう一度お試しください。",
-    soldout2: "今年の分は、すべて予約が入りました。",
+    notConfigured: "注文受付の設定がまだです。",
+    sendFailed: "注文の送信に失敗しました。時間をおいてもう一度お試しください。",
+    soldout2: "今年の分は、売り切れました。",
     notEnough: (n: number) => `残りは${n}本です。本数を減らしてもう一度お試しください。`,
   },
   en: {
-    closed: "Reservations have not opened yet.",
-    soldout: "This year's bottles are all reserved.",
+    closed: "Sales have not opened yet.",
+    soldout: "This year's bottles are sold out.",
     name: "Please enter your name.",
     email: "Please check your email address.",
     qty: (max: number) => `Please choose between 1 and ${max} bottles.`,
@@ -47,9 +47,9 @@ const msg = {
     payment: "Please choose a payment method.",
     noCard: "Card and PayPay payment is not ready yet. Please choose bank transfer.",
     noBank: "Bank transfer details are not set up yet.",
-    notConfigured: "Reservations are not set up yet.",
-    sendFailed: "The reservation could not be sent. Please try again in a moment.",
-    soldout2: "This year's bottles are all reserved.",
+    notConfigured: "Ordering is not set up yet.",
+    sendFailed: "The order could not be sent. Please try again in a moment.",
+    soldout2: "This year's bottles are sold out.",
     notEnough: (n: number) => `Only ${n} ${n === 1 ? "bottle is" : "bottles are"} left. Please choose fewer and try again.`,
   },
 } satisfies Record<Lang, unknown>;
@@ -115,7 +115,7 @@ export async function POST(request: Request) {
   const submittedAt = now.toISOString();
 
   const summary = [
-    `予約番号: ${id}`,
+    `注文番号: ${id}`,
     `お名前: ${name}`,
     `メール: ${email}`,
     `商品: ${product.name} ${product.size}（瓶詰め ${product.bottlingDate}）`,
@@ -150,7 +150,7 @@ export async function POST(request: Request) {
   const customerText = [
     `${name} 様`,
     "",
-    `Olive1の予約を受け付けました。予約番号は ${id} です。`,
+    `Olive1のご注文を受け付けました。注文番号は ${id} です。`,
     "",
     summary,
     "",
@@ -161,20 +161,20 @@ export async function POST(request: Request) {
           `${bank.type} ${bank.number}`,
           `名義: ${bank.holder}`,
           `金額: ${yen(total)}${shipping ? `（送料 ${yen(shipping)} を含む）` : ""}`,
-          `お振込みは ${payDeadline(now)} まで（予約から${product.payDays}日以内）にお願いします。振込手数料はご負担ください。`,
-          "期限までに入金を確認できない場合、予約は取り消しになります。",
-          "振込名義の先頭に予約番号の下4桁を入れていただけると照合が早いです。",
-          `入金を確認したら、本番号（n/${product.bottles}）をお知らせします。`,
+          `お振込みは ${payDeadline(now)} まで（ご注文から${product.payDays}日以内）にお願いします。振込手数料はご負担ください。`,
+          "期限までに入金を確認できない場合、ご注文は取り消しになります。",
+          "振込名義の先頭に注文番号の下4桁を入れていただけると照合が早いです。",
+          `入金を確認したら、メールでお知らせします。`,
         ]
       : [
           "【カード・PayPay の決済】",
           "下のリンクから決済に進んでください。決済ページでは同じ本数を選んでください。",
           cardUrl ?? "",
-          `決済を確認したら、本番号（n/${product.bottles}）をお知らせします。`,
+          `決済を確認したら、メールでお知らせします。`,
         ]),
     "",
     receive === "event"
-      ? `受け取りは「今年の油を開ける会」です。${product.eventWindow}。来られなくなった場合は発送に切り替えられます（送料 ${yen(product.shipping)}。${yen(product.freeShippingFrom)}以上は送料なし）。`
+      ? `受け取りは手渡しです。${product.eventWindow}。都合が合わない場合は発送に切り替えられます（送料 ${yen(product.shipping)}。${yen(product.freeShippingFrom)}以上は送料なし）。`
       : `${product.shipWindow}。`,
     "",
     `ご入金の前は、このメールへの返信で取り消せます。ご入金のあとは、お客様のご都合によるキャンセル・返品はお受けできません。破損や品質の不良があった場合は、到着から${product.claimDays}日以内にご連絡ください。交換または返金をします。`,
@@ -186,9 +186,9 @@ export async function POST(request: Request) {
   const customerTextEn = [
     `Dear ${name},`,
     "",
-    `Your Olive1 reservation is in. Your reservation number is ${id}.`,
+    `Your Olive1 order is in. Your order number is ${id}.`,
     "",
-    `Reservation: ${id}`,
+    `Order: ${id}`,
     `Name: ${name}`,
     `Email: ${email}`,
     `Product: ${product.name} ${product.size} (bottled ${product.bottlingDateEn})`,
@@ -209,20 +209,20 @@ export async function POST(request: Request) {
           `${bank.type} ${bank.number}`,
           `Account name: ${bank.holder}`,
           `Amount: ${yen(total)}${shipping ? ` (includes ${yen(shipping)} shipping)` : ""}`,
-          `Please pay by ${payDeadline(now, "en")} (within ${product.payDays} days of reserving). Transfer fees are yours to cover.`,
-          "If the payment is not confirmed by then, the reservation is cancelled.",
-          "Please put the last four digits of your reservation number at the start of the transfer name.",
-          `Once the payment is confirmed, your bottle number (n/${product.bottles}) will be sent by email.`,
+          `Please pay by ${payDeadline(now, "en")} (within ${product.payDays} days of ordering). Transfer fees are yours to cover.`,
+          "If the payment is not confirmed by then, the order is cancelled.",
+          "Please put the last four digits of your order number at the start of the transfer name.",
+          `Once the payment is confirmed, you will get an email.`,
         ]
       : [
           "[Card or PayPay payment]",
           "Please continue to the payment page below and choose the same number of bottles.",
           cardUrl ?? "",
-          `Once the payment is confirmed, your bottle number (n/${product.bottles}) will be sent by email.`,
+          `Once the payment is confirmed, you will get an email.`,
         ]),
     "",
     receive === "event"
-      ? `Collection is at the gathering to open this year's oil. ${product.eventWindowEn}. If you cannot come, you can switch to shipping (${yen(product.shipping)}, free from ${yen(product.freeShippingFrom)}).`
+      ? `Collection is by hand delivery. ${product.eventWindowEn}. If we cannot find a time, you can switch to shipping (${yen(product.shipping)}, free from ${yen(product.freeShippingFrom)}).`
       : `${product.shipWindowEn}.`,
     "",
     `Before you pay, you can cancel by replying to this email. After payment, cancellations and returns for your own reasons are not accepted. If a bottle arrives broken or faulty, email within ${product.claimDays} days of arrival and it is replaced or refunded.`,
@@ -263,7 +263,7 @@ export async function POST(request: Request) {
     from: from!,
     to: notifyTo!,
     replyTo: email,
-    subject: `[予約] ${id} ${name} ${qty}本 ${paymentLabel(payment)}`,
+    subject: `[注文] ${id} ${name} ${qty}本 ${paymentLabel(payment)}`,
     text: summary,
   });
   if (notify.error) {
@@ -275,7 +275,7 @@ export async function POST(request: Request) {
   const confirm = await resend.emails.send({
     from: from!,
     to: email,
-    subject: lang === "en" ? `Olive1: your reservation is in (${id})` : `Olive1 予約を受け付けました（${id}）`,
+    subject: lang === "en" ? `Olive1: your order is in (${id})` : `Olive1 ご注文を受け付けました（${id}）`,
     text: lang === "en" ? customerTextEn : customerText,
   });
   if (confirm.error) console.error("[reserve]", { step: "confirm", error: confirm.error });

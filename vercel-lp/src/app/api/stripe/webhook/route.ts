@@ -92,9 +92,9 @@ export async function POST(request: Request) {
       from,
       to,
       replyTo: email || undefined,
-      subject: `[入金・カード/PayPay] ${id ?? "予約番号なし"} ${name} ${qty}本 ${yen(amount)}`,
+      subject: `[入金・カード/PayPay] ${id ?? "注文番号なし"} ${name} ${qty}本 ${yen(amount)}`,
       text: [
-        `予約番号: ${id ?? "なし（決済リンクから直接）"}`,
+        `注文番号: ${id ?? "なし（決済リンクから直接）"}`,
         `お名前: ${name}`,
         `メール: ${email}`,
         `本数: ${qty}本`,
@@ -102,7 +102,7 @@ export async function POST(request: Request) {
         ...(address ? [`発送先: ${address}`] : []),
         `Stripe: ${s.id}`,
         "",
-        "台帳で本番号を振って、お客さんに返信してください。",
+        "台帳を確かめて、お客さんに返信してください。",
       ].join("\n"),
     });
     if (r.error) console.error("[stripe-webhook] notify", r.error);

@@ -5,26 +5,26 @@ export const product = {
   name: process.env.NEXT_PUBLIC_PRODUCT_NAME ?? "Hikaru's Olive",
   size: "105g", // 2026-11-03 Hikaru：首のある濃緑の角瓶。内容量は105g（岬工房の既存ラベルで確認）
   price: 5000, // 税込・送料別（2026-11-13 に 4,800 から変更）
-  shipping: 600, // 発送の送料・全国一律（2026-11-16 Hikaru。レターパックプラス）。会での手渡しは0円
+  shipping: 600, // 発送の送料・全国一律（2026-11-16 Hikaru。レターパックプラス）。手渡しは0円（12月の会はやらない＝2026-12-06 Hikaru。受け取りの値 "event" は「東京都内で手渡し」の意味で残す）
   freeShippingFrom: 10000, // 商品代金の合計がこの額以上なら送料なし（2026-11-19 Hikaru）。5,000円なら2本から
-  bottles: 36, // 詰める本数・本番号 n/36（2026-11-19 Hikaru：48本から36本に変更）。売るのは33本（台帳の TOTAL・会の試飲に3本）
+  bottles: 36, // 詰める本数。本番号は付けない＝2026-12-06 Hikaru（2026-11-19 Hikaru：48本から36本に変更）。売るのは33本（台帳の TOTAL・会の試飲に3本）
   // 特定商取引法の表示に使う条件（2026-11-16 Hikaru）。変える時は /legal と予約フォームの確認欄も同じ値を読む
-  payDays: 7, // 銀行振込の期限＝予約から7日以内。過ぎたら予約は取り消し
-  shipWindow: "2026年12月中旬から順次、12月20日までに発送します",
-  shipWindowEn: "Ships from mid-December 2026, all sent by December 20",
-  eventWindow: "12月上旬〜中旬の日曜、東京都内。日時と場所は12月1日までにメールでお知らせします",
-  eventWindowEn: "A Sunday in early to mid December, in Tokyo. Date and venue are emailed by December 1",
+  payDays: 7, // 銀行振込の期限＝ご注文から7日以内。過ぎたらご注文は取り消し
+  shipWindow: "ご入金を確認したら、順次発送します",
+  shipWindowEn: "Ships in order once payment is confirmed",
+  eventWindow: "東京都内。日時と場所は、ご注文のあとにメールでご相談します",
+  eventWindowEn: "In Tokyo. We agree the day and place by email after you order",
   claimDays: 7, // 破損・不良の連絡期限＝到着から7日以内
   harvest: "2026年10〜11月、小豆島で収穫・搾油",
   // 瓶詰め（充填）は 2026-11-18（Hikaru 確認 11/24）。env で上書きできる
   bottlingDate: process.env.NEXT_PUBLIC_BOTTLING_DATE ?? "2026年11月18日",
   bottlingLabel: process.env.NEXT_PUBLIC_BOTTLING_LABEL ?? "11月18日",
-  event: process.env.NEXT_PUBLIC_EVENT_NOTE ?? "12月上旬〜中旬、東京で「今年の油を開ける会」",
+  event: process.env.NEXT_PUBLIC_EVENT_NOTE ?? "東京都内で手渡し",
   // 英語版（/en）。日が決まったら NEXT_PUBLIC_BOTTLING_DATE_EN / LABEL_EN も入れる
   harvestEn: "Picked and pressed on Shodoshima, October to November 2026",
   bottlingDateEn: process.env.NEXT_PUBLIC_BOTTLING_DATE_EN ?? "November 18, 2026",
   bottlingLabelEn: process.env.NEXT_PUBLIC_BOTTLING_LABEL_EN ?? "November 18",
-  eventEn: process.env.NEXT_PUBLIC_EVENT_NOTE_EN ?? "Early to mid December, Tokyo: the gathering to open this year's oil",
+  eventEn: process.env.NEXT_PUBLIC_EVENT_NOTE_EN ?? "Handed over in Tokyo",
 };
 
 export const maxQty = 6;
@@ -82,13 +82,13 @@ export type ReceiveMethod = "event" | "ship";
 export type PaymentMethod = "bank" | "card";
 
 export function receiveLabel(r: ReceiveMethod, lang: "ja" | "en" = "ja") {
-  if (lang === "en") return r === "event" ? "Collect at the December gathering" : "Shipping";
-  return r === "event" ? "12月の会で受け取る" : "発送";
+  if (lang === "en") return r === "event" ? "Hand delivery in Tokyo" : "Shipping";
+  return r === "event" ? "手渡し（東京都内）" : "発送";
 }
 
 export function paymentLabel(p: PaymentMethod, lang: "ja" | "en" = "ja") {
-  if (lang === "en") return p === "bank" ? "Bank transfer" : "Card or PayPay (Stripe)";
-  return p === "bank" ? "銀行振込" : "カード・PayPay（Stripe）";
+  if (lang === "en") return p === "bank" ? "Bank transfer" : "Card or PayPay";
+  return p === "bank" ? "銀行振込" : "カード・PayPay";
 }
 
 // 予約番号。振込の名義・照合用。R-日付-4桁

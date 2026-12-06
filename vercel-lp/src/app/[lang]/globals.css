@@ -252,7 +252,7 @@ h1,
   height: auto;
 }
 .brand small {
-  color: var(--blue);
+  color: var(--ink);
   font-size: 1em;
 }
 .nav-links {
@@ -374,9 +374,6 @@ h1,
   justify-content: center;
   gap: clamp(14px, 3vw, 36px);
 }
-.hero-bottle .bottle {
-  height: clamp(300px, 46vw, 540px);
-}
 .hero-title {
   width: clamp(150px, 22vw, 280px);
   height: auto;
@@ -470,7 +467,7 @@ h1,
 }
 .stat-row {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 14px;
   margin: 26px 0;
 }
@@ -774,9 +771,9 @@ h1,
 }
 .clip .vid {
   position: relative;
-  /* 素材はすべて 1280x720。セルも 16:9 にして、切り抜きも引き伸ばしもせず
-     元の画角のまま表示する。 */
-  aspect-ratio: 16 / 9;
+  /* 素材は 540x720（3:4）。元の 1280x720 は縦の動画を横に引き伸ばしていたので、
+     2026-12-06 に正しい比率に戻し、第2話の写真と同じ 3:4 にそろえた。 */
+  aspect-ratio: 3 / 4;
   border-radius: var(--r);
   overflow: hidden;
   background: var(--fill);
@@ -805,8 +802,15 @@ h1,
 .episode2 {
   margin-top: clamp(40px, 6vw, 64px);
 }
-.episode2 h3 {
+/* 第何話の題は、どの話も同じ見た目（墨・同じ大きさ）。青いのは区画の見出し「旅の記録」だけ */
+.ep-title {
   font-size: clamp(22px, 3vw, 30px);
+}
+.journey-intro .ep-title {
+  margin-top: 18px;
+}
+.journey-intro .lead {
+  margin-top: 12px;
 }
 .episode2 > p {
   max-width: 720px;
@@ -848,6 +852,53 @@ h1,
 }
 .fb-media img {
   object-fit: cover;
+}
+/* 完成した瓶の写真（切り抜き）を、地の色の上に立てて見せる */
+.fb-media.fb-bottle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.fb-bottle .bottle {
+  position: absolute;
+  top: 6%;
+  bottom: 6%;
+  left: 50%;
+  height: 88%;
+  transform: translateX(-50%);
+}
+.fb-bottle .bottle img {
+  object-fit: contain;
+}
+/* トップの最初の画面と購入ページの瓶も、「最初の一本」と同じ地の色の角丸の上に立てる */
+.bottle-card {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  background: var(--fill);
+  flex: 0 0 auto;
+}
+.bottle-card .bottle {
+  position: absolute;
+  top: 6%;
+  left: 50%;
+  height: 88%;
+  transform: translateX(-50%);
+}
+.bottle-card .bottle img {
+  object-fit: contain;
+}
+.hero-bottle .bottle-card {
+  height: clamp(320px, 46vw, 560px);
+}
+.reserve-visual .bottle-card {
+  height: clamp(300px, 40vw, 420px);
+}
+@media (max-width: 560px) {
+  .reserve-visual .bottle-card {
+    height: 250px;
+  }
 }
 .fb-spec {
   list-style: none;
@@ -1191,6 +1242,10 @@ h1,
 }
 .final .label {
   justify-content: center;
+}
+/* 中央寄せの見出しは頭の線を外す（線のぶん文字が右にずれるため） */
+.final .label::before {
+  display: none;
 }
 .final h2 {
   font-size: clamp(26px, 4.6vw, 44px);
@@ -1963,11 +2018,11 @@ footer a:hover {
   margin: 0;
   color: var(--ink);
 }
-/* ラベル付きの瓶の写真（components/bottle.tsx）。写真は 414×1400 */
+/* ラベル付きの瓶の写真（components/bottle.tsx）。写真は 608×1600・縁は黄色く光らせている */
 .bottle {
   position: relative;
   margin: 0;
-  aspect-ratio: 414 / 1400;
+  aspect-ratio: 608 / 1600;
   flex: 0 0 auto;
 }
 .bottle img {
@@ -1982,11 +2037,13 @@ footer a:hover {
   padding: clamp(20px, 3vw, 30px) 0;
   border-top: 1px solid var(--line);
 }
-.reserve-visual .bottle {
-  height: clamp(280px, 40vw, 380px);
-}
 .reserve-visual .hero-title {
   width: clamp(140px, 30vw, 220px);
+}
+@media (max-width: 560px) {
+  .reserve-visual .hero-title {
+    width: 120px;
+  }
 }
 /* オリーブの枝（余白のあしらい） */
 .olive-mark {
@@ -2172,8 +2229,10 @@ footer a:hover {
 .legal-section li {
   margin-bottom: 6px;
 }
+/* フォームの p の余白0の指定に負けないよう、form から指定する */
+form p.form-privacy,
 .form-privacy {
-  margin: 10px 0 0;
+  margin: 16px 0 0;
   font-size: 12.5px;
   color: var(--ink-soft);
 }
