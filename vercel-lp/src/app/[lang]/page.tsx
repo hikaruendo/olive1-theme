@@ -64,7 +64,9 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             </div>
             {/* 最初の画面＝白地にラベル付きの瓶（題字は 2026-12-06 に外した） */}
             <div className="hero-bottle">
-              <Bottle alt={`${product.name} ${product.size}`} sizes="(max-width: 860px) 110px, 150px" priority />
+              <div className="bottle-card">
+                <Bottle alt={`${product.name} ${product.size}`} sizes="(max-width: 860px) 110px, 150px" priority />
+              </div>
             </div>
           </div>
           {/* 畑の写真は瓶のすぐ下へ */}

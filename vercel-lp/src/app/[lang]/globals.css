@@ -873,6 +873,31 @@ h1,
 .fb-bottle .bottle img {
   object-fit: contain;
 }
+/* トップの最初の画面と購入ページの瓶も、「最初の一本」と同じ地の色の角丸の上に立てる */
+.bottle-card {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  background: var(--fill);
+  flex: 0 0 auto;
+}
+.bottle-card .bottle {
+  position: absolute;
+  top: 6%;
+  left: 50%;
+  height: 88%;
+  transform: translateX(-50%);
+}
+.bottle-card .bottle img {
+  object-fit: contain;
+}
+.hero-bottle .bottle-card {
+  height: clamp(320px, 46vw, 560px);
+}
+.reserve-visual .bottle-card {
+  height: 220px;
+}
 .fb-spec {
   list-style: none;
   margin: 0;
@@ -2200,8 +2225,10 @@ footer a:hover {
 .legal-section li {
   margin-bottom: 6px;
 }
+/* フォームの p の余白0の指定に負けないよう、form から指定する */
+form p.form-privacy,
 .form-privacy {
-  margin: 10px 0 0;
+  margin: 16px 0 0;
   font-size: 12.5px;
   color: var(--ink-soft);
 }
