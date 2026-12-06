@@ -10,11 +10,11 @@ type Section = { h: string; p?: string[]; list?: string[]; after?: string[] };
 const ja = {
   meta: {
     title: "プライバシーポリシー｜Olive1",
-    description: "Olive1（kando1合同会社）が、クラブへの登録と予約でお預かりする情報、使う目的、預け先、開示や削除の方法について。",
+    description: "Olive1（kando1合同会社）が、クラブへの登録とご注文でお預かりする情報、使う目的、預け先、開示や削除の方法について。",
   },
   label: "Privacy ／ 個人情報",
   h1: "プライバシーポリシー",
-  lead: "Olive1 がお預かりする情報と、その使い方です。集めるのは、クラブのメールと予約に必要なものだけです。",
+  lead: "Olive1 がお預かりする情報と、その使い方です。集めるのは、クラブのメールとご注文に必要なものだけです。",
   crumb: "プライバシーポリシー",
   sections: [
     {
@@ -31,7 +31,7 @@ const ja = {
       p: ["このサイトでお預かりするのは、次の情報です。"],
       list: [
         "クラブへの登録：メールアドレス、興味のあること（任意）、登録した日時、表示していた言語",
-        "予約：お名前、メールアドレス、本数、受け取り方法、発送先（発送の場合）、お支払い方法、紹介してくれた人の名前（任意）、メモ（任意）、予約した日時",
+        "ご注文：お名前、メールアドレス、本数、受け取り方法、発送先（発送の場合）、お支払い方法、紹介してくれた人の名前（任意）、メモ（任意）、予約した日時",
         "カード・PayPay でのお支払い：決済は Stripe のページで行います。カード番号や PayPay の情報は Olive1 には届きません。Stripe から受け取るのは、お名前、メールアドレス、配送先、決済した金額と結果です",
         "銀行振込でのお支払い：振込の名義と金額（入金の確認に使います）",
         "お問い合わせ：メールに書かれた内容と、メールアドレス",
@@ -41,8 +41,8 @@ const ja = {
     {
       h: "3. 使う目的",
       list: [
-        "予約の受付と確認、入金の確認、発送または手渡し、そのためのご連絡",
-        "クラブのメールの配信（入荷や予約のお知らせ、旅の記録）。予約をされた方にも、翌年の予約のご案内などをお送りします",
+        "ご注文の受付と確認、入金の確認、発送または手渡し、そのためのご連絡",
+        "クラブのメールの配信（入荷や販売のお知らせ、旅の記録）。ご購入いただいた方にも、翌年の販売のご案内などをお送りします",
         "お問い合わせへの返信",
         "サイトと商品の改善（個人を特定しない統計として）",
         "法令で定められた取引の記録の保存",
@@ -56,7 +56,7 @@ const ja = {
       ],
       list: [
         "Resend（米国）：メールの送信、クラブの名簿",
-        "Google（米国）：予約の台帳（スプレッドシート）、メールの受信",
+        "Google（米国）：注文の台帳（スプレッドシート）、メールの受信",
         "Stripe（米国、日本ではストライプジャパン株式会社）：カード・PayPay の決済",
         "Vercel（米国）：サイトの配信、閲覧の統計",
         "日本郵便など配送事業者：発送（お名前と発送先）",
@@ -71,7 +71,7 @@ const ja = {
     {
       h: "6. 保存する期間",
       list: [
-        "予約と入金の記録：法令で定められた期間（帳簿書類として7年）",
+        "注文と入金の記録：法令で定められた期間（帳簿書類として7年）",
         "クラブの登録：配信を止めるまで。削除をご希望の場合はご連絡ください",
       ],
     },
@@ -99,11 +99,11 @@ const ja = {
 const en: typeof ja = {
   meta: {
     title: "Privacy policy｜Olive1",
-    description: "What Olive1 (kando1 LLC) collects when you join the club or reserve a bottle, why, where it is kept, and how to ask for access or deletion.",
+    description: "What Olive1 (kando1 LLC) collects when you join the club or buy a bottle, why, where it is kept, and how to ask for access or deletion.",
   },
   label: "Privacy",
   h1: "Privacy policy",
-  lead: "What Olive1 collects and how it is used. Only what the club emails and reservations need.",
+  lead: "What Olive1 collects and how it is used. Only what the club emails and orders need.",
   crumb: "Privacy policy",
   sections: [
     {
@@ -120,7 +120,7 @@ const en: typeof ja = {
       p: ["This site collects the following."],
       list: [
         "Joining the club: email address, what you are interested in (optional), the time you joined, and the language you were viewing",
-        "Reserving: name, email address, number of bottles, how you will receive them, shipping address (if shipped), payment method, the name of the person who referred you (optional), notes (optional), and the time of the reservation",
+        "Ordering: name, email address, number of bottles, how you will receive them, shipping address (if shipped), payment method, the name of the person who referred you (optional), notes (optional), and the time of the reservation",
         "Paying by card or PayPay: payment happens on Stripe's page. Your card number and PayPay details never reach Olive1. Stripe passes on your name, email address, shipping address, and the amount and result of the payment",
         "Paying by bank transfer: the name on the transfer and the amount, used to match your payment",
         "Contacting Olive1: the content of your email and your email address",
@@ -130,8 +130,8 @@ const en: typeof ja = {
     {
       h: "3. What it is used for",
       list: [
-        "Taking and confirming reservations, matching payments, shipping or handing over bottles, and contacting you about them",
-        "Sending club emails (arrivals, reservation openings, notes from the journey). People who reserve also receive notices such as next year's reservations",
+        "Taking and confirming orders, matching payments, shipping or handing over bottles, and contacting you about them",
+        "Sending club emails (arrivals, sale openings, notes from the journey). People who buy also receive notices such as next year's sale",
         "Replying to enquiries",
         "Improving the site and the products, using statistics that do not identify you",
         "Keeping transaction records as the law requires",
@@ -143,7 +143,7 @@ const en: typeof ja = {
       p: ["For the purposes above, information is held with the following service providers, including companies in the United States."],
       list: [
         "Resend (United States): sending email, the club list",
-        "Google (United States): the reservation ledger (a spreadsheet), incoming email",
+        "Google (United States): the order ledger (a spreadsheet), incoming email",
         "Stripe (United States; Stripe Japan in Japan): card and PayPay payments",
         "Vercel (United States): delivering the site, browsing statistics",
         "Japan Post and other carriers: shipping (name and address)",
@@ -158,7 +158,7 @@ const en: typeof ja = {
     {
       h: "6. How long it is kept",
       list: [
-        "Reservation and payment records: for the period the law requires (seven years, as accounting records)",
+        "Order and payment records: for the period the law requires (seven years, as accounting records)",
         "Club membership: until you unsubscribe. Write in if you would like it deleted",
       ],
     },

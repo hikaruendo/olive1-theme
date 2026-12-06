@@ -16,7 +16,7 @@ const ja = {
     h1hl: "36",
     h1b: "本。",
     lead: "エクストラバージンオリーブオイル（EVOO）は、オリーブの果汁です。搾った瞬間から変わっていく、生鮮に近い食べもの。開けた日からは空気にふれて、香りが少しずつ重くなっていきます。目安は、開けてから2ヶ月。だから、2ヶ月で使い切れる量にしました。今年の搾りたてを、小豆島から。",
-    ctaPrimary: "予約ページを見る",
+    ctaPrimary: "購入ページを見る",
     ctaGhost: "旅を見る",
     chips: ["自分で飲んで選んだ油だけ", "酸度と過酸化物価を測る", "工房から直接お届け"],
     imgAlt: "小豆島のオリーブの丘から見た海と町",
@@ -63,7 +63,7 @@ const ja = {
   oils: {
     label: "The First Bottle ／ 今年の一本",
     title: "最初の一本は小豆島から",
-    note: "1本 105g、税込5,000円。予約ページで販売しています。",
+    note: "1本 105g、税込5,000円。購入ページで販売しています。",
     imgAlt: "ラベルを貼った Hikaru's Olive の瓶。首のある濃い緑の角瓶に、黒いキャップ",
     spec: [
       { k: "産地", v: "香川県・小豆島" },
@@ -76,7 +76,7 @@ const ja = {
     ],
     body: "今年穫れた実を、島で搾って、そのままお届けします。寝かせません。いいオイルほど、使い切れずに残すのがいちばんもったいない。だから、使い切れる量にしました。1回にティースプーン1杯、食べる直前にたらして、開けてから2ヶ月くらいです。",
     cta: "次の油の知らせを受け取る",
-    reserveCta: "予約ページを見る",
+    reserveCta: "購入ページを見る",
   },
   sip: {
     label: "First Sip ／ 確かめ方",
@@ -130,7 +130,7 @@ const ja = {
     items: [
       {
         q: "どこで買えますか？",
-        a: "このサイトの予約ページで販売しています。全部で36本です。",
+        a: "このサイトの購入ページで販売しています。全部で36本です。",
         open: true,
       },
       {
@@ -166,7 +166,7 @@ const ja = {
   final: {
     label: "On sale",
     title: "今年の36本、販売しています。",
-    cta: "予約ページを見る",
+    cta: "購入ページを見る",
   },
 };
 
@@ -185,7 +185,7 @@ const en: typeof ja = {
     h1hl: "36",
     h1b: " bottles.",
     lead: "Extra virgin olive oil is olive juice. It starts changing the moment it is pressed, closer to fresh produce than to a pantry staple. Once opened, air gets in and the aroma slowly goes flat. Two months is the mark. So the bottle holds what you can finish in two months. This year's fresh oil, from Shodoshima.",
-    ctaPrimary: "See the reservation page",
+    ctaPrimary: "See the order page",
     ctaGhost: "See the journey",
     chips: ["Only oil I have tasted and chosen", "Acidity and peroxide value measured", "Straight from the mill"],
     imgAlt: "The sea and town seen from an olive hillside on Shodoshima",
@@ -232,7 +232,7 @@ const en: typeof ja = {
   oils: {
     label: "The First Bottle ／ This year's bottle",
     title: "The first bottle comes from Shodoshima",
-    note: "105 g a bottle, 5,000 yen with tax. On sale on the reservation page.",
+    note: "105 g a bottle, 5,000 yen with tax. On sale on the order page.",
     imgAlt: "A labelled bottle of Hikaru's Olive: a dark green square bottle with a neck and a black cap",
     spec: [
       { k: "Origin", v: "Shodoshima, Kagawa, Japan" },
@@ -245,7 +245,7 @@ const en: typeof ja = {
     ],
     body: "This year's olives, pressed on the island and sent to you as they are. No aging. With good oil, the worst outcome is a half-finished bottle going stale. So the bottle is sized to be finished. One teaspoon, added just before eating, lasts about two months.",
     cta: "Hear about the next oil",
-    reserveCta: "See the reservation page",
+    reserveCta: "See the order page",
   },
   sip: {
     label: "First Sip ／ How to check",
@@ -299,7 +299,7 @@ const en: typeof ja = {
     items: [
       {
         q: "Where can I buy it?",
-        a: "On the reservation page of this site. There are 36 bottles in all.",
+        a: "On the order page of this site. There are 36 bottles in all.",
         open: true,
       },
       {
@@ -335,7 +335,7 @@ const en: typeof ja = {
   final: {
     label: "On sale",
     title: "This year's 36 bottles are on sale.",
-    cta: "See the reservation page",
+    cta: "See the order page",
   },
 };
 

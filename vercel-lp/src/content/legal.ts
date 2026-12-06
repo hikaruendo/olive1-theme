@@ -14,7 +14,7 @@ const ja = {
   },
   label: "Legal ／ 表記",
   h1: "特定商取引法に基づく表記",
-  lead: "Olive1 の通信販売についての表記です。予約の前にご確認ください。",
+  lead: "Olive1 の通信販売についての表記です。ご注文の前にご確認ください。",
   crumb: "特定商取引法に基づく表記",
   rows: [
     { k: "販売業者", v: seller.company },
@@ -31,7 +31,7 @@ const ja = {
     { k: "お支払い方法", v: "銀行振込、クレジットカード、PayPay（いずれも Stripe）" },
     {
       k: "お支払いの時期",
-      v: `銀行振込：予約から${product.payDays}日以内。期限までに入金を確認できない場合、予約は取り消しになります。\nクレジットカード・PayPay：予約のあとに進む決済ページで、その場で決済されます。`,
+      v: `銀行振込：ご注文から${product.payDays}日以内。期限までに入金を確認できない場合、ご注文は取り消しになります。\nクレジットカード・PayPay：ご注文のあとに進む決済ページで、その場で決済されます。`,
     },
     {
       k: "お渡しの時期",
@@ -48,7 +48,7 @@ const ja = {
     },
   ],
   updated: "2026年11月16日 制定・12月6日 改定",
-  back: "予約ページへ",
+  back: "購入ページへ",
 };
 
 const en: typeof ja = {
@@ -58,7 +58,7 @@ const en: typeof ja = {
   },
   label: "Legal",
   h1: "Legal notice",
-  lead: "Notice required by Japan's Act on Specified Commercial Transactions. Please read it before you reserve.",
+  lead: "Notice required by Japan's Act on Specified Commercial Transactions. Please read it before you order.",
   crumb: "Legal notice",
   rows: [
     { k: "Seller", v: seller.companyEn },
@@ -75,13 +75,13 @@ const en: typeof ja = {
     { k: "Payment methods", v: "Bank transfer (Japanese bank), card or PayPay (Stripe)" },
     {
       k: "When you pay",
-      v: `Bank transfer: within ${product.payDays} days of reserving. If the payment is not confirmed by then, the reservation is cancelled.\nCard or PayPay: charged on the payment page that follows the reservation.`,
+      v: `Bank transfer: within ${product.payDays} days of ordering. If the payment is not confirmed by then, the order is cancelled.\nCard or PayPay: charged on the payment page that follows the reservation.`,
     },
     {
       k: "Delivery",
       v: `Shipping: ${product.shipWindowEn}. Shipping is within Japan only.\nHand delivery: ${product.eventWindowEn}. If we cannot find a time, you can switch to shipping (${shipping}, free from ${free}).`,
     },
-    { k: "Quantity", v: "Limited. Reservations close when the bottles are gone." },
+    { k: "Quantity", v: "Limited. Orders close when the bottles are gone." },
     {
       k: "Cancellation",
       v: `Before you pay, you can cancel by email. After payment, cancellations for your own reasons are not accepted.\nIf the oil cannot be delivered by the dates above for reasons on the seller's side, you can ask for a full refund.`,
@@ -92,7 +92,7 @@ const en: typeof ja = {
     },
   ],
   updated: "Effective November 16, 2026; updated December 6, 2026",
-  back: "Back to reservations",
+  back: "Back to the order page",
 };
 
 export const legalText: Record<Lang, typeof ja> = { ja, en };
