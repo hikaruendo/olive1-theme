@@ -164,13 +164,13 @@ export async function POST(request: Request) {
           `お振込みは ${payDeadline(now)} まで（予約から${product.payDays}日以内）にお願いします。振込手数料はご負担ください。`,
           "期限までに入金を確認できない場合、予約は取り消しになります。",
           "振込名義の先頭に予約番号の下4桁を入れていただけると照合が早いです。",
-          `入金を確認したら、本番号（n/${product.bottles}）をお知らせします。`,
+          `入金を確認したら、メールでお知らせします。`,
         ]
       : [
           "【カード・PayPay の決済】",
           "下のリンクから決済に進んでください。決済ページでは同じ本数を選んでください。",
           cardUrl ?? "",
-          `決済を確認したら、本番号（n/${product.bottles}）をお知らせします。`,
+          `決済を確認したら、メールでお知らせします。`,
         ]),
     "",
     receive === "event"
@@ -212,13 +212,13 @@ export async function POST(request: Request) {
           `Please pay by ${payDeadline(now, "en")} (within ${product.payDays} days of reserving). Transfer fees are yours to cover.`,
           "If the payment is not confirmed by then, the reservation is cancelled.",
           "Please put the last four digits of your reservation number at the start of the transfer name.",
-          `Once the payment is confirmed, your bottle number (n/${product.bottles}) will be sent by email.`,
+          `Once the payment is confirmed, you will get an email.`,
         ]
       : [
           "[Card or PayPay payment]",
           "Please continue to the payment page below and choose the same number of bottles.",
           cardUrl ?? "",
-          `Once the payment is confirmed, your bottle number (n/${product.bottles}) will be sent by email.`,
+          `Once the payment is confirmed, you will get an email.`,
         ]),
     "",
     receive === "event"

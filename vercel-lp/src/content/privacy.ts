@@ -41,7 +41,7 @@ const ja = {
     {
       h: "3. 使う目的",
       list: [
-        "予約の受付と確認、入金の確認、発送または手渡し、本番号などのご連絡",
+        "予約の受付と確認、入金の確認、発送または手渡し、そのためのご連絡",
         "クラブのメールの配信（入荷や予約のお知らせ、旅の記録）。予約をされた方にも、翌年の予約のご案内などをお送りします",
         "お問い合わせへの返信",
         "サイトと商品の改善（個人を特定しない統計として）",
@@ -130,7 +130,7 @@ const en: typeof ja = {
     {
       h: "3. What it is used for",
       list: [
-        "Taking and confirming reservations, matching payments, shipping or handing over bottles, and telling you your bottle number",
+        "Taking and confirming reservations, matching payments, shipping or handing over bottles, and contacting you about them",
         "Sending club emails (arrivals, reservation openings, notes from the journey). People who reserve also receive notices such as next year's reservations",
         "Replying to enquiries",
         "Improving the site and the products, using statistics that do not identify you",
