@@ -40,7 +40,6 @@ export default async function ThanksPage({
   const total = subtotal + shipping;
   const bank = method === "bank" ? getBankInfo() : null;
   const stripe = method === "card" ? getStripePaymentLink(receive, qty) : null;
-  const bottlingDate = reserveText[lang].product.bottlingDate;
   const event = reserveText[lang].product.event;
 
   return (
@@ -63,8 +62,7 @@ export default async function ThanksPage({
               <div>
                 <dt>{t.product}</dt>
                 <dd>
-                  {product.name} {product.size}（{t.bottlingPrefix}
-                  {bottlingDate}）
+                  {product.name} {product.size}
                 </dd>
               </div>
               {hasQty && (

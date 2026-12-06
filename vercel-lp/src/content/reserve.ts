@@ -7,9 +7,9 @@ const free = yen(product.freeShippingFrom);
 const ja = {
   meta: {
     title: `予約｜Olive1 — ${product.name} ${product.size}`,
-    description: `2026年10〜11月、小豆島で収穫・搾油した油を${product.bottles}本。瓶詰めは${product.bottlingDate}。発送か東京都内で手渡し。`,
+    description: `2026年10〜11月、小豆島で収穫・搾油した油を${product.bottles}本。発送か東京都内で手渡し。`,
     ogTitle: `予約｜Olive1 — ${product.name}`,
-    ogDescription: `${product.harvest}。${product.bottlingDate}瓶詰め。${product.bottles}本。`,
+    ogDescription: `${product.harvest}。${product.bottles}本。`,
     thanksTitle: "予約を受け付けました｜Olive1",
   },
   product: {
@@ -108,7 +108,6 @@ const ja = {
     leadA: "予約番号は ",
     leadB: " です。確認メールを送りました。届かない時は迷惑メールフォルダも見てください。",
     product: "商品",
-    bottlingPrefix: "瓶詰め ",
     qty: "本数",
     qtyValue: (n: number) => `${n}本`,
     subtotal: "小計",
@@ -138,9 +137,9 @@ const ja = {
 const en: typeof ja = {
   meta: {
     title: `Reserve｜Olive1 — ${product.name} ${product.size}`,
-    description: `${product.bottles} bottles of oil picked and pressed on Shodoshima in October and November 2026. Bottled ${product.bottlingDateEn}. Shipped, or handed over in Tokyo.`,
+    description: `${product.bottles} bottles of oil picked and pressed on Shodoshima in October and November 2026. Shipped, or handed over in Tokyo.`,
     ogTitle: `Reserve｜Olive1 — ${product.name}`,
-    ogDescription: `${product.harvestEn}. Bottled ${product.bottlingDateEn}. ${product.bottles} bottles.`,
+    ogDescription: `${product.harvestEn}. ${product.bottles} bottles.`,
     thanksTitle: "Reservation received｜Olive1",
   },
   product: {
@@ -238,7 +237,6 @@ const en: typeof ja = {
     leadA: "Your reservation number is ",
     leadB: ". A confirmation email is on its way. If it does not arrive, check your spam folder.",
     product: "Product",
-    bottlingPrefix: "bottled ",
     qty: "Bottles",
     qtyValue: (n: number) => `${n}`,
     subtotal: "Subtotal",
