@@ -208,7 +208,6 @@ export function ReserveForm({ lang, cardAvailable, bankAvailable, maxSelectable 
           {status === "loading" ? t.sending : payment === "card" ? t.submitCard : t.submit}
         </button>
       </div>
-      <p className="reserve-confirm-notice">{t.confirm.notice}</p>
       {message && <p className={`form-message ${status === "error" ? "is-error" : ""}`}>{message}</p>}
     </form>
   );
