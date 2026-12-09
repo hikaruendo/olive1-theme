@@ -154,7 +154,7 @@ export async function POST(request: Request) {
     "",
     summary,
     "",
-    ...(payment === "bank" && bank
+    ...(bank
       ? [
           "【お振込先】",
           `${bank.bank} ${bank.branch}`,
@@ -166,12 +166,7 @@ export async function POST(request: Request) {
           "振込名義の先頭に注文番号の下4桁を入れていただけると照合が早いです。",
           `入金を確認したら、メールでお知らせします。`,
         ]
-      : [
-          "【カード・PayPay の決済】",
-          "下のリンクから決済に進んでください。決済ページでは同じ本数を選んでください。",
-          cardUrl ?? "",
-          `決済を確認したら、メールでお知らせします。`,
-        ]),
+      : []),
     "",
     receive === "event"
       ? `受け取りは手渡しです。${product.eventWindow}。都合が合わない場合は発送に切り替えられます（送料 ${yen(product.shipping)}。${yen(product.freeShippingFrom)}以上は送料なし）。`
@@ -202,7 +197,7 @@ export async function POST(request: Request) {
     ...(referrer ? [`Referred by: ${referrer}`] : []),
     ...(note ? [`Notes: ${note}`] : []),
     "",
-    ...(payment === "bank" && bank
+    ...(bank
       ? [
           "[Bank transfer]",
           `${bank.bank} ${bank.branch}`,
@@ -214,12 +209,7 @@ export async function POST(request: Request) {
           "Please put the last four digits of your order number at the start of the transfer name.",
           `Once the payment is confirmed, you will get an email.`,
         ]
-      : [
-          "[Card or PayPay payment]",
-          "Please continue to the payment page below and choose the same number of bottles.",
-          cardUrl ?? "",
-          `Once the payment is confirmed, you will get an email.`,
-        ]),
+      : []),
     "",
     receive === "event"
       ? `Collection is by hand delivery. ${product.eventWindowEn}. If we cannot find a time, you can switch to shipping (${yen(product.shipping)}, free from ${yen(product.freeShippingFrom)}).`
@@ -258,27 +248,32 @@ export async function POST(request: Request) {
 
   const resend = new Resend(resendApiKey);
 
-  // 1) 自分への通知。台帳がある時は記録は残っているので、落ちてもログだけ。台帳が無い時は受け付けない
-  const notify = await resend.emails.send({
-    from: from!,
-    to: notifyTo!,
-    replyTo: email,
-    subject: `[注文] ${id} ${name} ${qty}本 ${paymentLabel(payment)}`,
-    text: summary,
-  });
-  if (notify.error) {
-    console.error("[reserve]", { step: "notify", error: notify.error });
-    if (!useSheet) return bad(m.sendFailed, 502);
-  }
+  // カード・PayPay は、ここではメールを送らない。決済が済んだ時に /api/stripe/webhook が
+  // 自分への通知とお客さんへの確認メールを送る（払わずに閉じた注文でメールが飛ばないように）。
+  // 銀行振込は振込先を知らせる必要があるので、ここで送る。
+  if (payment === "bank") {
+    // 1) 自分への通知。台帳がある時は記録は残っているので、落ちてもログだけ。台帳が無い時は受け付けない
+    const notify = await resend.emails.send({
+      from: from!,
+      to: notifyTo!,
+      replyTo: email,
+      subject: `[注文・振込待ち] ${id} ${name} ${qty}本 ${yen(total)}`,
+      text: summary,
+    });
+    if (notify.error) {
+      console.error("[reserve]", { step: "notify", error: notify.error });
+      if (!useSheet) return bad(m.sendFailed, 502);
+    }
 
-  // 2) お客さんへの確認メール（落ちてもログだけ。予約は成立）
-  const confirm = await resend.emails.send({
-    from: from!,
-    to: email,
-    subject: lang === "en" ? `Olive1: your order is in (${id})` : `Olive1 ご注文を受け付けました（${id}）`,
-    text: lang === "en" ? customerTextEn : customerText,
-  });
-  if (confirm.error) console.error("[reserve]", { step: "confirm", error: confirm.error });
+    // 2) お客さんへの確認メール（振込先つき。落ちてもログだけ。注文は成立）
+    const confirm = await resend.emails.send({
+      from: from!,
+      to: email,
+      subject: lang === "en" ? `Olive1: your order is in (${id})` : `Olive1 ご注文を受け付けました（${id}）`,
+      text: lang === "en" ? customerTextEn : customerText,
+    });
+    if (confirm.error) console.error("[reserve]", { step: "confirm", error: confirm.error });
+  }
 
   // 3) クラブの名簿にも入れる（任意）
   const segmentId = process.env.RESEND_SEGMENT_ID;

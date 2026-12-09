@@ -99,7 +99,6 @@ const ja = {
       legalB: " に、お預かりする情報の扱いは ",
       privacyLink: "プライバシーポリシー",
       privacyB: " にあります。",
-      notice: "確定すると、代金のお支払いが発生します。",
     },
   },
   thanks: {
@@ -229,7 +228,6 @@ const en: typeof ja = {
       legalB: ", and how your details are handled is in the ",
       privacyLink: "privacy policy",
       privacyB: ".",
-      notice: "Confirming means you agree to pay for this order.",
     },
   },
   thanks: {
