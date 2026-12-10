@@ -12,7 +12,9 @@ import { alternates, href, isLang, ogImages, ogLocale } from "@/lib/i18n";
 import { reserveText } from "@/content/reserve";
 import { ui } from "@/content/ui";
 
-export const dynamic = "force-dynamic";
+// 開かれるたびに作り直さない。60秒に1回だけ作り直す（残り本数は最大60秒遅れる。
+// 売り切れの最終判定は注文時に台帳がするので、本数を超えて売れることはない）
+export const revalidate = 60;
 
 type Params = { lang: string };
 
