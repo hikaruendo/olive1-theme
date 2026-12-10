@@ -7,10 +7,14 @@ import { ReserveForm } from "@/components/reserve-form";
 import Image from "next/image";
 import { Bottle } from "@/components/bottle";
 import { getBankInfo, getReserveStatus, getStripePaymentLink, maxQty, product, yen } from "@/lib/reserve";
+import { sheetRemaining } from "@/lib/sheet";
 import { alternates, href, isLang, ogImages, ogLocale } from "@/lib/i18n";
 import { reserveText } from "@/content/reserve";
 import { ui } from "@/content/ui";
 
+// 開かれるたびに作り直さない。1時間に1回だけ作り直す（残り本数は最大1時間遅れる。
+// 売り切れの最終判定は注文時に台帳がするので、本数を超えて売れることはない）
+export const revalidate = 3600;
 
 type Params = { lang: string };
 
@@ -32,10 +36,10 @@ export default async function ReservePage({ params }: { params: Promise<Params> 
   const t = reserveText[lang];
   const c = ui[lang].crumb;
   const envStatus = getReserveStatus();
-  // ページでは台帳の残り本数を読まない（静的なページ）。本数の判定は注文時に /api/reserve がする。
-  // 売り切れの表示は RESERVE_STATUS=soldout で切り替える
-  const status = envStatus;
-  const selectable = maxQty;
+  // 受付中の時だけ台帳から残り本数を読む。0なら売り切れ表示に切り替える
+  const remaining = envStatus === "open" ? await sheetRemaining() : null;
+  const status = envStatus === "open" && remaining === 0 ? "soldout" : envStatus;
+  const selectable = Math.min(maxQty, remaining ?? maxQty);
   const cardAvailable = !!getStripePaymentLink();
   const bankAvailable = !!getBankInfo();
 
@@ -46,6 +50,7 @@ export default async function ReservePage({ params }: { params: Promise<Params> 
     { k: t.page.facts.bottles, v: t.page.facts.bottlesValue },
     { k: t.page.facts.price, v: `${yen(product.price)}${t.page.facts.priceSuffix}` },
     { k: t.page.facts.receive, v: `${t.product.event}${t.page.facts.receiveSuffix}` },
+    ...(status === "open" && remaining !== null ? [{ k: t.page.facts.remaining, v: t.page.facts.remainingValue(remaining) }] : []),
   ];
 
   return (
