@@ -61,7 +61,7 @@ export async function sheetRemaining(): Promise<number | null> {
   if (!sheetConfigured()) return null;
   try {
     const res = await fetch(process.env.SHEET_WEBHOOK_URL!, {
-      cache: "no-store",
+      next: { revalidate: 3600 },
       signal: AbortSignal.timeout(8000),
     });
     const data = (await res.json()) as { ok?: boolean; remaining?: number };
