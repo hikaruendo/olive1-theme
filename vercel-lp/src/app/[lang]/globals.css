@@ -241,19 +241,18 @@ h1,
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: var(--font-brand), var(--latin);
-  font-weight: 700;
   font-size: 26px;
-  letter-spacing: 0;
   color: var(--ink);
+}
+/* 屋号「Olive1」のロゴ（SVG）。高さは .brand の font-size に合わせる */
+.brand-word {
+  display: block;
+  height: 1.15em;
+  width: auto;
 }
 .brand-mark {
   width: 30px;
   height: auto;
-}
-.brand small {
-  color: var(--ink);
-  font-size: 1em;
 }
 .nav-links {
   display: flex;
