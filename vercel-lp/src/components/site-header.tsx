@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { Wordmark } from "./wordmark";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -40,9 +41,7 @@ export function SiteHeader({ lang }: { lang: Lang }) {
       <div className="wrap nav">
         <Link className="brand" href={href(lang, "/")} onClick={() => setOpen(false)}>
           <Image className="brand-mark" src="/images/brand/star_black.png" alt="" width={1178} height={1504} sizes="32px" priority />
-          <span>
-            Olive<small>1</small>
-          </span>
+          <Wordmark className="brand-word" />
         </Link>
         <nav className="nav-links">
           {links.map((l) => (

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Wordmark } from "./wordmark";
 import Link from "next/link";
 import { href, type Lang } from "@/lib/i18n";
 import { ui } from "@/content/ui";
@@ -11,7 +12,7 @@ export function SiteFooter({ lang }: { lang: Lang }) {
         <div className="foot-grid">
           <div>
             <Link className="brand" href={href(lang, "/#top")}>
-              Olive<small>1</small>
+              <Wordmark className="brand-word" />
             </Link>
             <p className="foot-tagline">{t.footer.tagline}</p>
             <Image className="foot-island" src="/images/brand/island_black.png" alt="" width={1331} height={436} sizes="150px" />
