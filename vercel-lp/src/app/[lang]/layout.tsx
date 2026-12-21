@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Zen_Kaku_Gothic_New, IBM_Plex_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
-import { alternates, isLang, langs, ogLocale, siteUrl, type Lang } from "@/lib/i18n";
+import { alternates, isLang, langs, ogImages, ogLocale, siteUrl, type Lang } from "@/lib/i18n";
 import { home } from "@/content/home";
 import "./globals.css";
 
@@ -36,6 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
       description: t.ogDescription,
       locale: ogLocale[lang],
       type: "website",
+      images: ogImages,
     },
   };
 }
