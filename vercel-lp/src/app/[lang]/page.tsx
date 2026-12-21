@@ -65,7 +65,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             {/* 最初の画面＝白地にラベル付きの瓶（題字は 2026-12-06 に外した） */}
             <div className="hero-bottle">
               <div className="bottle-card">
-                <Bottle alt={`${product.name} ${product.size}`} sizes="(max-width: 860px) 110px, 150px" priority />
+                <Bottle alt={`${product.name} ${product.size}`} sizes="(max-width: 860px) 70vw, 450px" priority />
               </div>
             </div>
           </div>
@@ -117,7 +117,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             </div>
             <div className="first-bottle">
               <div className="fb-media fb-bottle">
-                <Bottle alt={t.oils.imgAlt} sizes="(max-width: 860px) 130px, 170px" />
+                <Bottle alt={t.oils.imgAlt} sizes="(max-width: 860px) 90vw, 480px" photo="avocado" />
               </div>
               <div className="fb-body">
                 <ul className="fb-spec">
