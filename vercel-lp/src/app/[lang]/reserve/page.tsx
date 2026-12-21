@@ -76,7 +76,7 @@ export default async function ReservePage({ params }: { params: Promise<Params> 
               {/* ラベル付きの瓶。content/reserve.ts の page.design（「デザイン作成中…」）はもう出していない */}
               <div className="reserve-visual">
                 <div className="bottle-card">
-                  <Bottle alt={`${product.name} ${product.size}`} sizes="(max-width: 560px) 200px, 340px" priority photo="bottle" />
+                  <Bottle alt={`${product.name} ${product.size}`} sizes="(max-width: 560px) 200px, 340px" priority />
                 </div>
                 <Image
                   className="hero-title"
