@@ -852,24 +852,7 @@ h1,
 .fb-media img {
   object-fit: cover;
 }
-/* 完成した瓶の写真（切り抜き）を、地の色の上に立てて見せる */
-.fb-media.fb-bottle {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.fb-bottle .bottle {
-  position: absolute;
-  top: 6%;
-  bottom: 6%;
-  left: 50%;
-  height: 88%;
-  transform: translateX(-50%);
-}
-.fb-bottle .bottle img {
-  object-fit: contain;
-}
-/* トップの最初の画面と購入ページの瓶も、「最初の一本」と同じ地の色の角丸の上に立てる */
+/* トップの最初の画面と購入ページの瓶の写真も、「最初の一本」と同じ 4:5 の角丸の枠に敷く */
 .bottle-card {
   position: relative;
   aspect-ratio: 4 / 5;
@@ -877,16 +860,6 @@ h1,
   overflow: hidden;
   background: var(--fill);
   flex: 0 0 auto;
-}
-.bottle-card .bottle {
-  position: absolute;
-  top: 6%;
-  left: 50%;
-  height: 88%;
-  transform: translateX(-50%);
-}
-.bottle-card .bottle img {
-  object-fit: contain;
 }
 .hero-bottle .bottle-card {
   height: clamp(320px, 46vw, 560px);
@@ -2019,13 +1992,12 @@ footer a:hover {
 }
 /* ラベル付きの瓶の写真（components/bottle.tsx）。写真は 608×1600・縁は黄色く光らせている */
 .bottle {
-  position: relative;
+  position: absolute;
+  inset: 0;
   margin: 0;
-  aspect-ratio: 608 / 1600;
-  flex: 0 0 auto;
 }
 .bottle img {
-  object-fit: contain;
+  object-fit: cover;
 }
 .reserve-visual {
   margin: 28px 0 0;
